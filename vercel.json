@@ -1,52 +1,11 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "name": "catamaran-costa-brava",
-  "framework": "eleventy",
   "buildCommand": "npm run build",
   "outputDirectory": "_site",
+  "framework": "eleventy",
+  "installCommand": "npm install",
   "devCommand": "npm run dev",
-  "installCommand": "npm ci",
-  "regions": ["cdg1"],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://wa.me https://maps.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me mailto:" }
-      ]
-    },
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
-      ]
-    },
-    {
-      "source": "/manifest.json",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
-      ]
-    },
-    {
-      "source": "/robots.txt",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
-      ]
-    },
-    {
-      "source": "/sitemap.xml",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
-      ]
-    }
-  ],
-  "rewrites": [
-    { "source": "/:lang/", "destination": "/:lang/index.html" },
-    { "source": "/", "destination": "/es/index.html" }
-  ],
-  "cleanUrls": true,
-  "trailingSlash": true
+  "github": {
+    "enabled": true,
+    "autoAlias": true
+  }
 }
