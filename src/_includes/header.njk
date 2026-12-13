@@ -1,0 +1,43 @@
+<header class="header" role="banner">
+  <div class="container nav">
+    <a href="#main" class="brand" aria-label="{{ t.site.name }} - Inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <path d="M19 3L4 29H19ZM23 10L36 29H23Z" fill="currentColor"/>
+        <path d="M3 32Q20 39 37 32" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span class="brand-text">
+        {{ t.site.name }}
+        <small class="brand-subtitle">{{ t.site.tagline }}</small>
+      </span>
+    </a>
+
+    <nav id="navlinks" class="nav-links" aria-label="{{ t.nav.experiences }}">
+      <a href="#experiencias">{{ t.nav.experiences }}</a>
+      <a href="#embarque">{{ t.nav.boarding }}</a>
+      <a href="#faq">{{ t.nav.faq }}</a>
+      <a href="#contacto">{{ t.nav.contact }}</a>
+    </nav>
+
+    <select
+      id="language"
+      class="lang-select"
+      aria-label="{{ 'Idioma' if lang == 'es' else 'Language' }}"
+      autocomplete="off"
+    >
+      {% for code, name in t.languages %}
+      <option value="/{{ code }}/index.html" {% if code == lang %}selected{% endif %}>{{ name }}</option>
+      {% endfor %}
+    </select>
+
+    <button
+      class="mobile-toggle"
+      id="menu"
+      aria-label="{{ t.nav.experiences }}"
+      aria-expanded="false"
+      aria-controls="navlinks"
+      type="button"
+    >☰</button>
+
+    <a href="#contacto" class="btn btn-primary">{{ t.nav.cta }}</a>
+  </div>
+</header>

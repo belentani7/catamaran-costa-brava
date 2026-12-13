@@ -1,0 +1,73 @@
+---
+layout: base.njk
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "/{{ lang }}/404.html"
+---
+{% set t = locales[lang] %}
+
+<section class="section" style="min-height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center;" aria-labelledby="not-found-title">
+  <div class="container">
+    <div style="max-width: 500px; margin: 0 auto;">
+      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="var(--color-brand-accent)" stroke-width="1.5" style="margin-bottom: var(--space-6);" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 8v4M12 16h.01"/>
+      </svg>
+
+      <h1 id="not-found-title" style="margin-bottom: var(--space-4); font-size: var(--font-size-fluid-4xl);">
+        {{ 'Página no encontrada' if lang == 'es' else 'Page not found' }}
+      </h1>
+
+      <p class="lead" style="margin-bottom: var(--space-8);">
+        {% if lang == 'es' %}
+        Lo sentimos, la página que buscas no existe o ha sido movida.
+        {% elif lang == 'ca' %}
+        Ho sentim, la pàgina que busques no existeix o ha estat moguda.
+        {% elif lang == 'fr' %}
+        Désolé, la page que vous recherchez n'existe pas ou a été déplacée.
+        {% elif lang == 'de' %}
+        Entschuldigung, die gesuchte Seite existiert nicht oder wurde verschoben.
+        {% elif lang == 'it' %}
+        Spiacenti, la pagina che cerchi non esiste o è stata spostata.
+        {% elif lang == 'pt' %}
+        Desculpe, a página que você procura não existe ou foi movida.
+        {% elif lang == 'nl' %}
+        Sorry, de pagina die u zoekt bestaat niet of is verplaatst.
+        {% else %}
+        Sorry, the page you're looking for doesn't exist or has been moved.
+        {% endif %}
+      </p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center;">
+        <a href="/{{ lang }}/" class="btn btn-primary">
+          ← {{ 'Volver al inicio' if lang == 'es' else 'Back to home' }}
+        </a>
+        <a href="/{{ lang }}/#contacto" class="btn btn-outline">
+          {{ 'Contactar' if lang == 'es' else 'Contact' }}
+        </a>
+      </div>
+
+      <p class="small" style="margin-top: var(--space-6); color: var(--color-muted);">
+        {% if lang == 'es' %}
+        ¿Perdido? Consulta nuestras <a href="/{{ lang }}/#experiencias" style="color: var(--color-brand-accent);">experiencias</a> o <a href="/{{ lang }}/#embarque" style="color: var(--color-brand-accent);">puntos de embarque</a>.
+        {% elif lang == 'ca' %}
+        Perdut? Consulta les nostres <a href="/{{ lang }}/#experiencies" style="color: var(--color-brand-accent);">experiències</a> o <a href="/{{ lang }}/#embarcament" style="color: var(--color-brand-accent);">punts d'embarcament</a>.
+        {% elif lang == 'fr' %}
+        Perdu ? Consultez nos <a href="/{{ lang }}/#experiences" style="color: var(--color-brand-accent);">expériences</a> ou <a href="/{{ lang }}/#embarquement" style="color: var(--color-brand-accent);">points d'embarquement</a>.
+        {% elif lang == 'de' %}
+        Verloren? Sehen Sie unsere <a href="/{{ lang }}/#experiences" style="color: var(--color-brand-accent);">Erlebnisse</a> oder <a href="/{{ lang }}/#embarque" style="color: var(--color-brand-accent);">Anlegestellen</a>.
+        {% elif lang == 'it' %}
+        Perso? Consulta le nostre <a href="/{{ lang }}/#experienze" style="color: var(--color-brand-accent);">esperienze</a> o <a href="/{{ lang }}/#imbarco" style="color: var(--color-brand-accent);">punti d'imbarco</a>.
+        {% elif lang == 'pt' %}
+        Perdido? Confira nossas <a href="/{{ lang }}/#experiencias" style="color: var(--color-brand-accent);">experiências</a> ou <a href="/{{ lang }}/#embarque" style="color: var(--color-brand-accent);">pontos de embarque</a>.
+        {% elif lang == 'nl' %}
+        Verloren? Bekijk onze <a href="/{{ lang }}/#ervaringen" style="color: var(--color-brand-accent);">ervaringen</a> of <a href="/{{ lang }}/#instappen" style="color: var(--color-brand-accent);">instapprokken</a>.
+        {% else %}
+        Lost? Check our <a href="/{{ lang }}/#experiences" style="color: var(--color-brand-accent);">experiences</a> or <a href="/{{ lang }}/#boarding" style="color: var(--color-brand-accent);">boarding points</a>.
+        {% endif %}
+      </p>
+    </div>
+  </div>
+</section>

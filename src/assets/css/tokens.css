@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Catamaran Costa Brava — Design Tokens
+   Single source of truth for colors, spacing, typography, motion
+   ========================================================================== */
+
+:root {
+  /* Color — Brand */
+
+  /* accent es color de TEXTO e interfaz: 5,6:1 sobre paper y panel.
+     on-accent es el texto que se apoya sobre un relleno de acento. */
+  --color-brand-deep: #062b3c;
+  --color-brand-accent: #0d6b66;
+  --color-brand-accent-hover: #0a5b57;
+  --color-brand-accent-light: #e8f4f3;
+  --color-on-accent: #fff;
+  --color-field: #fff;
+
+  /* Hero art — mundo diurno mediterráneo */
+  --hero-sky-top: #73c6cd;
+  --hero-sky-bottom: #fff0c8;
+  --hero-sea-top: #0d7188;
+  --hero-sea-bottom: #052b43;
+  --hero-sun: #fff0c8;
+  --hero-land: #0b2934;
+
+  /* Fondo del visor 3D antes del primer fotograma */
+  --stage-sky-top: #22485c;
+  --stage-sky-mid: #7ea8b4;
+  --stage-sky-bottom: #b9d2d8;
+
+  /* Color — Neutral */
+  --color-paper: #f7f5ef;
+  --color-panel: #fffefa;
+  --color-ink: #0b2934;
+  --color-muted: #52666b;
+  --color-line: #d5dfda;
+  --color-white: #fff;
+
+  /* Color — Semantic */
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+  --color-warning: #854d0e;
+  --color-warning-bg: #fef3c7;
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+  --color-focus: #0d6b66;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+  --font-serif: georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, sfmono-regular, "SF Mono", menlo, consolas, monospace;
+  --font-size-fluid-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --font-size-fluid-sm: clamp(0.875rem, 0.825rem + 0.25vw, 1rem);
+  --font-size-fluid-base: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+  --font-size-fluid-lg: clamp(1.125rem, 1.025rem + 0.5vw, 1.25rem);
+  --font-size-fluid-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --font-size-fluid-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --font-size-fluid-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --font-size-fluid-4xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --line-height-tight: 1.04;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Container */
+  --container-max: 1200px;
+  --container-padding: 0.92; /* 92% */
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 5%);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 10%), 0 4px 6px -4px rgb(0 0 0 / 10%);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 10%), 0 8px 10px -6px rgb(0 0 0 / 10%);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 500;
+  --z-toast: 600;
+
+  /* Motion */
+  --motion-reduce: 0.01ms;
+}
+
+/* Dark mode support (optional - for future) */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #0b2934;
+    --color-panel: #113040;
+    --color-ink: #f7f5ef;
+    --color-muted: #94a3b8;
+    --color-line: #35485a;
+    --color-brand-accent: #4fd1c5;
+    --color-brand-accent-hover: #6ee0d6;
+    --color-brand-accent-light: #0d3b3a;
+    --color-on-accent: #062b3c;
+    --color-field: #0a2230;
+
+    /* Hero art — mundo nocturno: la misma costa a la hora azul */
+    --hero-sky-top: #0e2b3d;
+    --hero-sky-bottom: #2b5a6b;
+    --hero-sea-top: #0a3d4d;
+    --hero-sea-bottom: #041a26;
+    --hero-sun: #e8f4f3;
+    --hero-land: #03141d;
+    --stage-sky-top: #08202d;
+    --stage-sky-mid: #16455a;
+    --stage-sky-bottom: #1d5568;
+    --color-focus: #4fd1c5;
+    --color-success: #4ade80;
+    --color-success-bg: #0f2f20;
+    --color-warning: #fbbf24;
+    --color-warning-bg: #33270a;
+    --color-error: #fca5a5;
+    --color-error-bg: #3a1414;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: var(--motion-reduce);
+    --transition-base: var(--motion-reduce);
+    --transition-slow: var(--motion-reduce);
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--motion-reduce) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--motion-reduce) !important;
+    scroll-behavior: auto !important;
+  }
+}

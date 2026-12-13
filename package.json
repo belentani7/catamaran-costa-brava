@@ -1,0 +1,46 @@
+{
+  "name": "catamaran-costa-brava",
+  "version": "1.0.0",
+  "description": "Catamaran Costa Brava — Multi-language static site for sailing experiences",
+  "private": true,
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "build:prod": "node -e \"process.env.NODE_ENV='production';require('@11ty/eleventy/cmd.js')\"",
+    "preview": "npx serve _site",
+    "lint:html": "htmlhint _site/**/*.html",
+    "lint:css": "stylelint src/assets/css",
+    "lint:js": "eslint src/assets/js/**/*.js",
+    "test:a11y": "npx pa11y-ci --config .pa11yci.json",
+    "test:lighthouse": "npx lighthouse-ci autorun",
+    "perf:budget": "node scripts/perf-budget.js",
+    "generate:sw": "node scripts/generate-sw.js",
+    "optimize:images": "node scripts/optimize-images.js",
+    "test:runtime": "node --test scripts/runtime-regressions.cjs"
+  },
+  "keywords": [
+    "catamaran",
+    "costa-brava",
+    "sailing",
+    "static-site",
+    "eleventy",
+    "multi-language",
+    "pwa"
+  ],
+  "author": "BELENTANI",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy-img": "^4.0.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^36.0.0",
+    "eslint": "^8.56.0",
+    "htmlhint": "^1.1.4",
+    "pa11y-ci": "^2.3.3",
+    "@lhci/cli": "^0.12.0",
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

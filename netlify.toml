@@ -1,0 +1,112 @@
+# Catamaran Costa Brava — Netlify Configuration
+# Deploy configuration for multi-language static site
+
+[build]
+  command = "npm run build"
+  publish = "_site"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+  ELEVENTY_ENV = "production"
+
+# Redirects for clean URLs and language handling
+[[redirects]]
+  from = "/"
+  to = "/es/"
+  status = 302
+  conditions = {Language = ["es", "es-ES", "es-MX"]}
+
+[[redirects]]
+  from = "/"
+  to = "/en/"
+  status = 302
+  conditions = {Language = ["en", "en-US", "en-GB"]}
+
+[[redirects]]
+  from = "/"
+  to = "/ca/"
+  status = 302
+  conditions = {Language = ["ca", "ca-ES"]}
+
+[[redirects]]
+  from = "/"
+  to = "/fr/"
+  status = 302
+  conditions = {Language = ["fr", "fr-FR"]}
+
+[[redirects]]
+  from = "/"
+  to = "/de/"
+  status = 302
+  conditions = {Language = ["de", "de-DE"]}
+
+[[redirects]]
+  from = "/"
+  to = "/it/"
+  status = 302
+  conditions = {Language = ["it", "it-IT"]}
+
+[[redirects]]
+  from = "/"
+  to = "/pt/"
+  status = 302
+  conditions = {Language = ["pt", "pt-PT", "pt-BR"]}
+
+[[redirects]]
+  from = "/"
+  to = "/nl/"
+  status = 302
+  conditions = {Language = ["nl", "nl-NL"]}
+
+# Default fallback
+[[redirects]]
+  from = "/"
+  to = "/es/"
+  status = 302
+
+# Trailing slash normalization
+[[redirects]]
+  from = "/:lang"
+  to = "/:lang/"
+  status = 301
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://wa.me https://maps.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me mailto:"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# Compression
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["netlify/functions/**/*"]
+
+# Edge functions for language detection (optional)
+# [[edge_functions]]
+#   path = "/*"
+#   function = "language-detector"

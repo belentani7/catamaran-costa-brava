@@ -1,0 +1,379 @@
+---
+layout: base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "/{{ lang }}/index.html"
+---
+{% set t = locales[lang] %}
+
+<!-- Hero Section -->
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="hero-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sky-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sky-bottom)"/>
+      </linearGradient>
+      <linearGradient id="sea" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sea-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sea-bottom)"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#sky)"/>
+    <circle cx="1000" cy="150" r="100" style="fill: var(--hero-sun)" opacity=".92"/>
+    <!-- Simplified catamaran silhouette -->
+    <g style="fill: var(--hero-land)" opacity="0.9">
+      <path d="M100 520 L100 380 200 340 320 420 450 390 600 500Z"/>
+      <path d="M1100 530 V360 L980 400 900 470 810 485 700 530Z"/>
+    </g>
+    <!-- Waves -->
+    <path d="M0 550 Q300 480 600 550 T1200 550 V800 H0Z" fill="url(#sea)" opacity="0.8"/>
+    <path d="M0 600 Q300 540 600 600 T1200 600 V800 H0Z" style="fill: var(--hero-sea-top)" opacity="0.6"/>
+  </svg>
+
+  <div class="container hero-content">
+    <h1 id="hero-title" class="hero-title">{{ t.hero.title }}</h1>
+    <p class="hero-subtitle lead">{{ t.hero.subtitle }}</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-primary btn-lg">{{ t.hero.cta }}</a>
+      <a href="#experiencias" class="btn btn-outline btn-lg">{{ t.nav.experiences }}</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>{{ t.hero.scrollHint }}</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M19 12l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- 3D Model Section -->
+<section id="barco" class="section section-boat" aria-labelledby="boat-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="boat-title" class="section-title">{{ t.viewer3d.heading }}</h2>
+      <p class="section-lede">{{ t.viewer3d.intro }}</p>
+    </header>
+
+    <div class="boat-viewer" data-catamaran3d>
+      <div class="boat-viewer-stage">
+        <canvas class="boat-viewer-canvas" width="1280" height="720" tabindex="0"
+                role="img" aria-label="{{ t.viewer3d.title }}"></canvas>
+        <div class="boat-viewer-fallback">
+          <svg viewBox="0 0 1200 520" aria-hidden="true" focusable="false">
+            <path d="M150 300 L150 214 226 186 318 244 412 224 520 300Z" fill="currentColor" opacity=".82"/>
+            <path d="M1050 306 L1050 200 L968 232 L902 272 L826 282 L730 306Z" fill="currentColor" opacity=".82"/>
+            <path d="M520 300 H680 L700 340 H500Z" fill="currentColor" opacity=".55"/>
+            <path d="M600 148 V300" stroke="currentColor" stroke-width="6"/>
+            <path d="M0 306 Q300 254 600 306 T1200 306 V520 H0Z" fill="currentColor" opacity=".16"/>
+          </svg>
+          <p>{{ t.viewer3d.fallback }}</p>
+        </div>
+      </div>
+
+      <div class="boat-viewer-bar">
+        <p class="boat-viewer-hint" data-viewer-hint>{{ t.viewer3d.hint }}</p>
+        <div class="boat-viewer-controls" role="group" aria-label="{{ t.viewer3d.controlsLabel }}">
+          <button type="button" class="boat-viewer-btn" data-viewer-action="reset" aria-label="{{ t.viewer3d.reset }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <dl class="boat-specs">
+        <div><dt>{{ t.viewer3d.specLoa }}</dt><dd>12,0 m</dd></div>
+        <div><dt>{{ t.viewer3d.specBeam }}</dt><dd>7,0 m</dd></div>
+        <div><dt>{{ t.viewer3d.specDraft }}</dt><dd>0,95 m</dd></div>
+        <div><dt>{{ t.viewer3d.specMast }}</dt><dd>15,6 m</dd></div>
+      </dl>
+      <p class="boat-specs-note">{{ t.viewer3d.specNote }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- Experiences Section -->
+<section id="experiencias" class="section" aria-labelledby="experiences-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.experiences.title }}</span>
+      <h2 id="experiences-title" class="section-title">{{ t.experiences.subtitle }}</h2>
+    </header>
+
+    <div class="grid grid-3">
+      {% for exp in t.experiences.items %}
+      <article class="card experience-card reveal">
+        <div class="card-body">
+          <span class="badge badge-primary">{{ exp.duration }}</span>
+          <h3 class="card-title">{{ exp.title }}</h3>
+          <p class="card-text">{{ exp.description }}</p>
+
+          <div class="card-meta">
+            <span class="card-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2v20M17 5H7"/>
+              </svg>
+              {{ exp.duration }}
+            </span>
+            <span class="card-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              {{ exp.capacity }}
+            </span>
+          </div>
+
+          <div class="experience-highlights">
+            {% for highlight in exp.highlights %}
+            <span class="experience-highlight">{{ highlight }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="card-body" style="border-top: 1px solid var(--color-line); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);">
+          <span class="badge badge-accent" style="font-size: var(--font-size-fluid-lg);">{{ exp.price }}</span>
+          <a href="#contacto" class="btn btn-primary" data-experience="{{ exp.id }}" data-book-item="{{ exp.id }}">{{ 'Reservar' if lang == 'es' else 'Book' }}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if t.facts %}
+<!-- Datos verificados de la salida -->
+<section id="datos" class="section" aria-labelledby="facts-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="facts-title" class="section-title">{{ t.facts.heading }}</h2>
+    </header>
+    <dl class="grid grid-4">
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label1 }}</dt><dd class="card-title">{{ t.facts.value1 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label2 }}</dt><dd class="card-title">{{ t.facts.value2 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label3 }}</dt><dd class="card-title">{{ t.facts.value3 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label4 }}</dt><dd class="card-title">{{ t.facts.value4 }}</dd></div></div>
+    </dl>
+  </div>
+</section>
+{% endif %}
+<section id="embarque" class="section" style="background: var(--color-panel);" aria-labelledby="boarding-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.boarding.title }}</span>
+      <h2 id="boarding-title" class="section-title">{{ t.boarding.subtitle }}</h2>
+    </header>
+
+    <div class="grid grid-3">
+      {% for port in t.boarding.ports %}
+      <article class="card port-card reveal">
+        <h3 class="port-name">{{ port.name }}</h3>
+        {% if port.address %}<address class="port-address" style="font-style: normal;">{{ port.address }}</address>{% endif %}
+        {% if port.landmark %}<p class="port-landmark">{{ port.landmark }}</p>{% endif %}
+        <p class="port-schedule">{{ port.schedule }}</p>
+        {% if port.gps %}
+        <a href="https://maps.google.com/?q={{ port.gps }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="margin-top: var(--space-4); width: 100%;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          {{ 'Ver en mapa' if lang == 'es' else 'View on map' }}
+        </a>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.faq.title }}</span>
+      <h2 id="faq-title" class="section-title">{{ 'Resolvemos tus dudas' if lang == 'es' else 'Your questions answered' }}</h2>
+    </header>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      {% for item in t.faq.items %}
+      <details class="faq-item reveal" style="margin-bottom: var(--space-4);">
+        <summary class="faq-question" aria-expanded="false">{{ item.q }}</summary>
+        <div class="faq-answer">
+          <p>{{ item.a }}</p>
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contacto" class="section" style="background: var(--color-panel);" aria-labelledby="contact-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.contact.title }}</span>
+      <h2 id="contact-title" class="section-title">{{ t.contact.subtitle }}</h2>
+    </header>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      <form id="enquiry" class="contact-form reveal" novalidate>
+        <input type="hidden" name="experience" id="experience" value="">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="experience-select" class="form-label">{{ t.contact.form.experienceLabel }}</label>
+            <select id="experience-select" name="experience" class="form-select" required>
+              <option value="">{{ t.contact.form.experiencePlaceholder }}</option>
+              {% for exp in t.experiences.items %}
+              <option value="{{ exp.id }}">{{ exp.title }} ({{ exp.price }})</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date" class="form-label">{{ t.contact.form.dateLabel }} <span aria-hidden="true">*</span></label>
+            <input type="date" id="date" name="date" class="form-input" required autocomplete="bday">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guests" class="form-label">{{ t.contact.form.guestsLabel }} <span aria-hidden="true">*</span></label>
+            <input type="text" id="guests" name="guests" class="form-input" placeholder="{{ t.contact.form.guestsPlaceholder }}" required autocomplete="off">
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">{{ 'Teléfono / WhatsApp' if lang == 'es' else 'Phone / WhatsApp' }} <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+34 600 000 000" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="form-label">{{ t.contact.form.messageLabel }}</label>
+          <textarea id="message" name="message" class="form-textarea" rows="4" placeholder="{{ t.contact.form.messagePlaceholder }}"></textarea>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary" id="whatsapp">{{ t.contact.form.submitWhatsApp }}</button>
+          <button type="button" class="btn btn-outline" id="email">{{ t.contact.form.submitEmail }}</button>
+          <button type="button" class="btn btn-ghost" id="copy" data-success="{{ t.contact.form.copySuccess }}">{{ t.contact.form.submitCopy }}</button>
+        </div>
+
+        <p id="status" class="form-status" aria-live="polite">{{ t.contact.form.statusReady }}</p>
+        <textarea id="manual" class="form-input" hidden aria-label="{{ 'Copia manual' if lang == 'es' else 'Manual copy' }}"></textarea>
+      </form>
+
+      <div class="contact-form reveal" style="margin-top: var(--space-10); padding: var(--space-6); background: var(--color-paper); border-radius: var(--radius-xl); text-align: center;">
+        <h3 class="card-title" style="margin-bottom: var(--space-4);">{{ t.contact.direct.title }}</h3>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4);">
+          <a href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-1.626-5.281 9.876 9.876 0 0 1 4.65-5.955 9.874 9.874 0 0 1 5.276-1.342 9.868 9.868 0 0 1 3.527.87c1.713.6 3.213 1.873 4.38 3.736a9.87 9.87 0 0 1 .944 5.347 9.87 9.87 0 0 1-2.167 4.803 9.867 9.867 0 0 1-5.083 1.697 9.867 9.867 0 0 1-3.466-.947c-.661-.247-1.26-.447-1.787-.588-.461-.125-.912-.226-1.33-.272-.657-.067-1.083-.104-1.437-.104-.38 0-.789.04-1.172.117"/>
+            </svg>
+            <span>{{ t.contact.direct.phone }}</span>
+          </a>
+          <a href="mailto:info@bluesailcostabrava.com" class="btn btn-outline">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>{{ t.contact.direct.email }}</span>
+          </a>
+        </div>
+        <p class="small" style="margin-top: var(--space-3); color: var(--color-muted);">{{ t.contact.direct.hours }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if t.testimonials %}
+<!-- Testimonials Section -->
+<section id="testimonios" class="section" style="background: var(--color-panel);" aria-labelledby="testimonials-title">
+  <div class="container" data-testimonials="main"></div>
+</section>
+{% endif %}
+
+<!-- Crew Section -->
+<section id="tripulacion" class="section" aria-labelledby="crew-title">
+  <div class="container" data-crew="main"></div>
+</section>
+
+
+<!-- Asistente de IA -->
+<section class="assistant" data-assistant>
+  <button type="button" class="assistant-launch" data-assistant-open aria-expanded="false" aria-controls="assistant-panel">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/>
+    </svg>
+    <span>{{ t.assistant.open }}</span>
+  </button>
+
+  <div class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="true" aria-labelledby="assistant-title" hidden
+       data-endpoint="/api/ai.php"
+       data-tts-endpoint="/api/tts.php"
+       data-lang="{{ lang }}"
+       data-whatsapp="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}">
+    <header class="assistant-head">
+      <span class="assistant-avatar" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 17h16c-2 3.4-4.7 5-8 5s-6-1.6-8-5Z"/>
+          <path d="M12 17V6"/>
+          <path d="M12 7.5 19 12h-7Z"/>
+        </svg>
+      </span>
+      <div class="assistant-identity">
+        <h2 id="assistant-title">{{ t.assistant.title }}</h2>
+        <p class="assistant-presence"><span class="assistant-dot" aria-hidden="true"></span><span data-assistant-status>{{ t.assistant.statusOnline }}</span></p>
+      </div>
+      <button type="button" class="assistant-icon" data-assistant-voice aria-pressed="false" aria-label="{{ t.assistant.voiceOn }}" title="{{ t.assistant.voiceOn }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+          <path d="M17 8.5a5 5 0 0 1 0 7"/>
+          <path d="M20 6a9 9 0 0 1 0 12"/>
+        </svg>
+      </button>
+      <button type="button" class="assistant-icon" data-assistant-close aria-label="{{ t.assistant.close }}" title="{{ t.assistant.close }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions" data-assistant-log></div>
+
+    <ul class="assistant-suggestions" data-assistant-suggestions aria-label="{{ t.assistant.quickReplies }}"></ul>
+
+    <form class="assistant-form" data-assistant-form>
+      <label class="visually-hidden" for="assistant-input">{{ t.assistant.placeholder }}</label>
+      <input id="assistant-input" data-assistant-input type="text" maxlength="600" autocomplete="off" placeholder="{{ t.assistant.placeholder }}" required>
+      <button type="submit" class="btn btn-primary">{{ t.assistant.send }}</button>
+    </form>
+
+    <p class="assistant-note">{{ t.assistant.disclaimer }}</p>
+    <script type="application/json" data-assistant-labels>{{ t.assistant | json | safe }}</script>
+  </div>
+</section>
+
+
+<!-- Newsletter Section -->
+<section id="newsletter" class="section" style="background: var(--color-panel);" aria-labelledby="newsletter-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.newsletter.title }}</span>
+      <h2 id="newsletter-title" class="section-title">{{ t.newsletter.subtitle }}</h2>
+    </header>
+    <form class="newsletter-form reveal" data-newsletter="footer" novalidate>
+      <div class="newsletter-form__content">
+        <label for="newsletter-email" class="sr-only">{{ t.newsletter.placeholder }}</label>
+        <input type="email" id="newsletter-email" name="email" class="form-input newsletter-form__input" placeholder="{{ t.newsletter.placeholder }}" required autocomplete="email">
+        <button type="submit" class="btn btn-primary newsletter-form__submit">{{ t.newsletter.subscribe }}</button>
+      </div>
+      <p class="newsletter-form__note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

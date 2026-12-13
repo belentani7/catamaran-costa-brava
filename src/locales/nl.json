@@ -1,0 +1,341 @@
+{
+  "site": {
+    "name": "Catamaran Costa Brava",
+    "tagline": "Lloret de Mar · Costa Brava",
+    "description": "Ontdek de Costa Brava met zeil, van de stranden van Lloret tot haar mediterrane cala's.",
+    "url": "https://catamaran-costabrava.com/es/",
+    "phone": "+34 657 852 904",
+    "email": "info@bluesailcostabrava.com",
+    "whatsapp": "+34 657 852 904"
+  },
+  "nav": {
+    "experiences": "Experiencias",
+    "boarding": "Embarque",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "cta": "Planifica tu salida"
+  },
+  "hero": {
+    "title": "Navega la Costa Brava",
+    "subtitle": "Catamarán compartido, charter privado y salidas al atardecer desde Lloret de Mar",
+    "cta": "Reserva tu plaza",
+    "scrollHint": "Desliza para explorar"
+  },
+  "experiences": {
+    "title": "Experiencias a vela",
+    "subtitle": "Elige tu aventura mediterránea",
+    "items": [
+      {
+        "id": "shared",
+        "title": "Tour Compartido en Catamarán",
+        "description": "Salida de 3 horas por las calas turquesa de Lloret. Incluye baño en cala cristalina, snorkel y bebida de bienvenida.",
+        "duration": "4 h",
+        "price": "50 €",
+        "capacity": "Hasta 146 plazas",
+        "highlights": [
+          "Redes de proa",
+          "Música a bordo",
+          "Tripulación profesional"
+        ]
+      }
+    ]
+  },
+  "boarding": {
+    "title": "Puntos de Embarque",
+    "subtitle": "Salimos desde las mejores playas de Lloret",
+    "ports": [
+      {
+        "id": "lloret",
+        "name": "Playa Grande — Lloret de Mar",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      },
+      {
+        "id": "fenals",
+        "name": "Platja de Fenals",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      },
+      {
+        "id": "blanes",
+        "name": "Playa de S'Abanell — Blanes",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "items": [
+      {
+        "q": "¿Hay que saber nadar?",
+        "a": "No es obligatorio. Disponemos de chalecos salvavidas homologados para todas las edades y la tripulación vela por la seguridad en todo momento."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacto y Reservas",
+    "subtitle": "¿Listo para zarpar? Escríbenos o llámanos",
+    "form": {
+      "experienceLabel": "Experiencia de interés",
+      "experiencePlaceholder": "Selecciona una experiencia",
+      "dateLabel": "Fecha preferida",
+      "guestsLabel": "Nº de personas",
+      "guestsPlaceholder": "Ej. 2 adultos, 1 niño",
+      "messageLabel": "Mensaje (opcional)",
+      "messagePlaceholder": "Detalles, alergias, ocasión especial...",
+      "submitWhatsApp": "Enviar por WhatsApp",
+      "submitEmail": "Enviar por Email",
+      "submitCopy": "Copiar al portapapeles",
+      "copySuccess": "¡Copiado! Pega en tu chat o email",
+      "statusReady": "Listo para enviar",
+      "required": "Campo obligatorio"
+    },
+    "direct": {
+      "title": "Contacto directo",
+      "phone": "Llamar / WhatsApp",
+      "email": "Email",
+      "hours": "Atención: 9:00–20:00 (temporada alta)"
+    }
+  },
+  "newsletter": {
+    "title": "Mantente al día",
+    "subtitle": "Recibe ofertas exclusivas y novedades",
+    "placeholder": "Tu email",
+    "subscribe": "Suscribirse",
+    "subscribing": "Suscribiendo...",
+    "thanks": "¡Gracias por suscribirte! Revisa tu bandeja de entrada.",
+    "invalidEmail": "Por favor, introduce un email válido",
+    "unavailable": "De nieuwsbriefinschrijving is nog niet aangesloten. Neem rechtstreeks contact met ons op.",
+    "error": "Het verzoek kon niet worden verzonden. Probeer het later opnieuw."
+  },
+  "cookieConsent": {
+    "title": "Valoramos tu privacidad",
+    "description": "Utilizamos cookies para mejorar tu experiencia, analizar el tráfico y personalizar contenido. Puedes aceptar todas, rechazarlas o configurar tus preferencias.",
+    "managePreferences": "Gestionar preferencias",
+    "acceptAll": "Aceptar todas",
+    "rejectAll": "Rechazar todas",
+    "savePreferences": "Guardar preferencias",
+    "required": "Requeridas",
+    "privacyPolicy": "Política de privacidad",
+    "cookiePolicy": "Política de cookies"
+  },
+  "crew": {
+    "title": "Nuestra tripulación",
+    "subtitle": "Profesionales del mar apasionados por lo que hacen",
+    "readMore": "Leer más",
+    "close": "Cerrar",
+    "certifications": "Certificaciones",
+    "experience": "Experiencia",
+    "languages": "Idiomas",
+    "memberProfile": "Perfil de tripulante",
+    "members": [
+      {
+        "name": "Capitán Antonio Martínez",
+        "role": "Patrón Principal",
+        "bioShort": "20+ años navegando la Costa Brava. Experto en calas ocultas y meteorología local.",
+        "bioFull": "Antonio nació en Lloret de Mar y creció entre redes y velas. Con más de dos décadas de experiencia, conoce cada rincón de la costa como la palma de su mano. Es instructor de vela certificado y ha participado en numerosas regatas mediterráneas.",
+        "certifications": [
+          "Patrón de Yate",
+          "Instructor de Vela",
+          "Primeros Auxilios Marítimos",
+          "GWO Sea Survival"
+        ],
+        "experience": [
+          "20 años navegando Costa Brava",
+          "5.000+ millas náuticas",
+          "100+ charters privados",
+          "Campeón Regata Costa Brava 2019"
+        ],
+        "languages": [
+          "Español",
+          "Catalán",
+          "Inglés",
+          "Francés"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/antoniomartinez",
+          "instagram": "https://instagram.com/capitan_antonio"
+        }
+      },
+      {
+        "name": "Laura Sánchez",
+        "role": "Jefa de Tripulación",
+        "bioShort": "Bióloga marina y patrón. Especialista en vida marina mediterránea y snorkel guiado.",
+        "bioFull": "Laura combina su pasión por el mar con su formación científica. Como bióloga marina, enriquece cada salida con explicaciones sobre la fauna y flora mediterránea. Certificada en buceo y snorkel guiado.",
+        "certifications": [
+          "Patrón de Embarcaciones de Recreo",
+          "Bióloga Marina",
+          "Guía de Snorkel",
+          "Rescate Acuático"
+        ],
+        "experience": [
+          "8 años en catamaranes",
+          "Especialista en fauna mediterránea",
+          "Guía de 500+ snorkels",
+          "Proyecto conservación Posidonia"
+        ],
+        "languages": [
+          "Español",
+          "Catalán",
+          "Inglés",
+          "Italiano"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/laurasanchez",
+          "instagram": "https://instagram.com/laura_marina"
+        }
+      },
+      {
+        "name": "Miguel Torres",
+        "role": "Oficial de Cubierta",
+        "bioShort": "Experto en maniobras de puerto y seguridad. Hace que cada embarque sea fluido y seguro.",
+        "bioFull": "Miguel es el responsable de que todo funcione a bordo. Desde las maniobras de atraque hasta la gestión de la seguridad, su experiencia técnica garantiza salidas impecables. También imparte formación de seguridad a nuevos tripulantes.",
+        "certifications": [
+          "Patrón de Yate",
+          "Operador Radio VHF",
+          "STCW Seguridad Básica",
+          "Mantenimiento Motores Marinos"
+        ],
+        "experience": [
+          "12 años en marina mercante",
+          "Experto en maniobras puerto",
+          "Formador seguridad STCW",
+          "Mantenimiento sistemas bordo"
+        ],
+        "languages": [
+          "Español",
+          "Catalán",
+          "Inglés"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/migueltorres"
+        }
+      },
+      {
+        "name": "Sofia Andersson",
+        "role": "Azafata & Experiencia Cliente",
+        "bioShort": "Multilingüe, atenta a cada detalle. Convierte cada salida en una experiencia personalizada.",
+        "bioFull": "Sofia se encarga de que cada pasajero se sienta especial. Desde la bienvenida hasta el catering personalizado, su atención al detalle y sus 5 idiomas hacen que clientes internacionales se sientan como en casa.",
+        "certifications": [
+          "Atención al Cliente Turístico",
+          "Manipulación Alimentos",
+          "Primeros Auxilios",
+          "Protocolo Eventos VIP"
+        ],
+        "experience": [
+          "6 años hostelería náutica",
+          "Especialista VIP & eventos",
+          "5 idiomas fluidos",
+          "Catering personalizado 200+ eventos"
+        ],
+        "languages": [
+          "Español",
+          "Catalán",
+          "Inglés",
+          "Francés",
+          "Sueco",
+          "Alemán"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/sofiaandersson",
+          "instagram": "https://instagram.com/sofia_atsea"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "legal": "Aviso Legal",
+    "privacy": "Privacidad",
+    "cookies": "Cookies",
+    "copyright": "© 2025 Catamaran Costa Brava. Todos los derechos reservados.",
+    "madeWith": "Hecho con ⛵ en la Costa Brava"
+  },
+  "languages": {
+    "es": "Español",
+    "ca": "Català",
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pt": "Português",
+    "nl": "Nederlands"
+  },
+  "viewer3d": {
+    "heading": "De boot, in drie dimensies",
+    "intro": "Schaalmodel van de catamaran zoals hij vaart: twee rompen, centrale kuip en trampoline op de boeg. Draai hem om de gewichtsverdeling en het echte dekoppervlak te zien voordat je aan boord gaat.",
+    "title": "3D-model van de catamaran",
+    "hint": "Sleep om te draaien. Met de viewer actief gebruik je de pijltjestoetsen om te draaien en + en − om te zoomen.",
+    "controlsLabel": "Bediening van de 3D-weergave",
+    "rotateLeft": "Naar bakboord draaien",
+    "rotateRight": "Naar stuurboord draaien",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen",
+    "reset": "Beginweergave",
+    "fallback": "Deze browser kan de 3D-weergave niet tonen. De boot blijft gedocumenteerd via de foto's en de boeking.",
+    "specNote": "Afmetingen van het model dat je ziet. De maten van het echte schip worden bij boeking bevestigd.",
+    "specLoa": "Lengte",
+    "specBeam": "Breedte",
+    "specDraft": "Diepgang",
+    "specMast": "Mast"
+  },
+  "facts": {
+    "heading": "De tocht in cijfers",
+    "label1": "Afvaarten",
+    "value1": "11:00–15:00 · 15:00–19:00",
+    "label2": "Prijs",
+    "value2": "50 € per persoon",
+    "label3": "Inbegrepen",
+    "value3": "Barbecue, 5 drankjes en DJ",
+    "label4": "Capaciteit",
+    "value4": "146 plaatsen · minimaal 5"
+  },
+  "assistant": {
+    "title": "Assistent van de catamaran",
+    "open": "Aan de assistente vragen",
+    "close": "Assistent sluiten",
+    "placeholder": "Stel je vraag…",
+    "send": "Versturen",
+    "thinking": "Consulteren…",
+    "agentName": "Núria",
+    "agentRole": "Bluesail-team",
+    "statusOnline": "Online · we antwoorden direct",
+    "statusOffline": "Buiten kantooruren · we leggen je vraag voor aan het team",
+    "typing": "aan het schrijven…",
+    "read": "Lezen",
+    "sent": "Verstuurd",
+    "quickReplies": "Snelle antwoorden",
+    "talkHuman": "Praten met een persoon",
+    "offlineNotice": "Op dit moment zijn we buiten kantooruren. Ik geef de gepubliceerde gegevens en leg je vraag voor aan het team.",
+    "noAnswer": "Ik heb dat niet bevestigd. Het team sluit dat af.",
+    "voiceOn": "Hardop voorlezen",
+    "voiceOff": "Geluidsinstellingen uitschakelen",
+    "voiceUnavailable": "Deze browser heeft geen goede stem in jouw taal, dus blijf ik schriftelijk communiceren.",
+    "voiceNoMicrosoft": "De stemmen van het systeem hebben een lage kwaliteit op dit apparaat; we hebben hun gebruik geschrapt.",
+    "retry": "Opnieuw proberen",
+    "deviceOffline": "Geen verbinding. Controleer je netwerk en probeer het opnieuw.",
+    "summaryIntro": "Hoi, ik kom van de webassistent.",
+    "disclaimer": "Antwoorden op basis van de gepubliceerde gegevens van de operator. Om een reservering te sluiten, spreek je het team aan.",
+    "onRequest": "op aanvraag",
+    "fallback": "Ik heb dat niet bevestigd. Neem contact op via WhatsApp en ze bevestigen het.",
+    "suggestions": [
+      "Hoeveel kost de catamaran-rit?",
+      "Wat is er inbegrepen in het ticket?",
+      "Waar vertrekt het schip?",
+      "Hoeveel plaatsen zijn er beschikbaar?"
+    ],
+    "answers": {
+      "greeting": "Hoi. Ik ben de assistent van Catamaran Costa Brava. Ik kan helpen met het ticket, de embarques, het schema en wat er inclusief is.",
+      "prices": "De ticketprijs voor de gedeelde rit is 50 € per persoon, met vier uur varen, BBQ, vijf drankjes en DJ. Vertrektijden 11:00–15:00 en 15:00–19:00. {season}.",
+      "group": "Voor {people} personen moet er gekeken worden naar capaciteit en exclusiviteit: de catamaran heeft plaats voor maximaal 146 met een minimum van 5. Het team bevestigt de beste optie via WhatsApp: {whatsapp}.",
+      "season": "{season}. Voor een specifieke datum bevestigt het team beschikbaarheid via WhatsApp: {whatsapp}.",
+      "boarding": "Regelmatige embarques: {boarding}. Tossa, Sant Feliu en Platja d'Aro alleen bij exclusieve uitstappen. Bij vragen, {whatsapp}.",
+      "duration": "Elke uitstap duurt vier uur: van 11:00 tot 15:00 en van 15:00 tot 19:00.",
+      "includes": "Inclusief BBQ aan boord, vijf drankjes per persoon en onbeperkt water, DJ en muziek tijdens de vaart. Er is een vegetarische/vegane alternatief indien twee dagen van tevoren wordt gemeld.",
+      "private": "De gedeelde uitstap gaat met andere groepen van dezelfde leeftijd; er zijn ook groeps- en feestuitstappen in exclusief gebruik. Wat past bij je?",
+      "capacity": "Capaciteit van 146 plaatsen en minimum van 5 per uitstap.",
+      "music": "De muziek wordt verzorgd door de DJ aan boord tijdens de heen- en terugvaart.",
+      "booking": "Online reserveren via de reserveringsmotor of via WhatsApp {whatsapp}. Het kantoor in Lloret is geopend van 10:30 tot 13:00 en van 16:30 tot 20:00, van maandag tot zaterdag.",
+      "cancel": "De annulatie- en slechtweercondities bevestigt het team voordat je reserveert: {whatsapp} of {phone}.",
+      "accessible": "Voor toegankelijkheid is het verstandig om dit vooraf met het team te bespreken: {whatsapp} of {phone}.",
+      "human": "Je wordt bediend door een persoon via {whatsapp}, via het {phone} of via {email}."
+    }
+  }
+}

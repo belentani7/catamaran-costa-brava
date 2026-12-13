@@ -1,0 +1,341 @@
+{
+  "site": {
+    "name": "Katamaran Costa Brava",
+    "tagline": "Lloret de Mar · Costa Brava",
+    "description": "Odwiedź Costa Brawe żaglowcem, od plaży w Lloret do śródziemnomorskich kal.",
+    "url": "https://catamaran-costabrava.com/es/",
+    "phone": "+34 657 852 904",
+    "email": "info@bluesailcostabrava.com",
+    "whatsapp": "+34 657 852 904"
+  },
+  "nav": {
+    "experiences": "Doświadczenia",
+    "boarding": "Embarkacja",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "cta": "Zaplanuj swoją wyprawę"
+  },
+  "hero": {
+    "title": "Płyń po Costa Brava",
+    "subtitle": "Katamaran współdzielony, prywatny charter i rejsy na zachód słońca z Lloret de Mar",
+    "cta": "Zarezerwuj miejsce",
+    "scrollHint": "Przewiń, aby eksplorować"
+  },
+  "experiences": {
+    "title": "Doświadczenia żeglarskie",
+    "subtitle": "Wybierz swoją przygodę nad Morzem Śródziemnym",
+    "items": [
+      {
+        "id": "shared",
+        "title": "Wspólny rejs katamaranem",
+        "description": "Wyjazd na 3 godziny w turkusowe kaly Lloret. Włącznie kąpiel w krystalicznej calie, nurkowanie ze snorklem i powitalne napój.",
+        "duration": "4 h",
+        "price": "50 €",
+        "capacity": "Do 146 osób",
+        "highlights": [
+          "Przód jachtu",
+          "Muzyka na pokładzie",
+          "Zespoł profesjonalny"
+        ]
+      }
+    ]
+  },
+  "boarding": {
+    "title": "Punkty Embarcacyjne",
+    "subtitle": "Wylatuemy z najlepszych plaży Lloret",
+    "ports": [
+      {
+        "id": "lloret",
+        "name": "Playa Grande — Lloret de Mar",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      },
+      {
+        "id": "fenals",
+        "name": "Platja de Fenals",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      },
+      {
+        "id": "blanes",
+        "name": "Playa de S'Abanell — Blanes",
+        "schedule": "11:00–15:00 · 15:00–19:00"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Często zadawane pytania",
+    "items": [
+      {
+        "q": "Czy trzeba umieć pływać?",
+        "a": "Nie jest to wymagane. Posiadamy homologowane kamizelki ratunkowe dla wszystkich wieków a załoga dba o bezpieczeństwo w każdej chwili."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt i Rezerwacje",
+    "subtitle": "Gotowy, by żeglować? Napisz do nas lub zadzwoń",
+    "form": {
+      "experienceLabel": "Doświadczenie",
+      "experiencePlaceholder": "Wybierz doświadczenie",
+      "dateLabel": "Preferowana data",
+      "guestsLabel": "Liczba osób",
+      "guestsPlaceholder": "Przykład: 2 dorosłych, 1 dziecko",
+      "messageLabel": "Wiadomość (opcjonalnie)",
+      "messagePlaceholder": "Szczegóły, alergie, specjalna okazja...",
+      "submitWhatsApp": "Wyślij przez WhatsApp",
+      "submitEmail": "Wyślij przez Email",
+      "submitCopy": "Kopiuj do schowka",
+      "copySuccess": "Skopiowano! Wklej w czacie lub e-mailu",
+      "statusReady": "Gotowy do wysłania",
+      "required": "Pole obowiązkowe"
+    },
+    "direct": {
+      "title": "Bezpośredni kontakt",
+      "phone": "Zadzwoń / WhatsApp",
+      "email": "Email",
+      "hours": "Godziny otwarcia: 9:00–20:00 (wysoki sezon)"
+    }
+  },
+  "newsletter": {
+    "title": "Bądź na bieżąco",
+    "subtitle": "Odbierz ekskluzywne oferty i nowości",
+    "placeholder": "Twój email",
+    "subscribe": "Zapisz się",
+    "subscribing": "Rejestrowanie...",
+    "thanks": "Dziękujemy za zapisanie się! Sprawdź swoją skrzynkę mailową.",
+    "invalidEmail": "Proszę, wprowadź poprawny adres email",
+    "unavailable": "Subskrypcja nie jest jeszcze aktywna. Skontaktuj się z nami bezpośrednio.",
+    "error": "Nie udało się wysłać prośby. Spróbuj ponownie później."
+  },
+  "cookieConsent": {
+    "title": "Cenimy Twojej prywatności",
+    "description": "Używamy plików cookie, aby poprawić Twoje doświadczenie, analizować ruch i dostosowywać treści. Możesz zaakceptować wszystkie, odrzucić je lub skonfigurować swoje preferencje.",
+    "managePreferences": "Zarządzaj preferencjami",
+    "acceptAll": "Zaakceptuj wszystkie",
+    "rejectAll": "Odmów wszystkie",
+    "savePreferences": "Zapisz preferencje",
+    "required": "Wymagane",
+    "privacyPolicy": "Polityka prywatności",
+    "cookiePolicy": "Polityka plików cookie"
+  },
+  "crew": {
+    "title": "Nasza załoga",
+    "subtitle": "Profesjonaliści morza pasjonowani tym, co robią",
+    "readMore": "Czytaj więcej",
+    "close": "Zamknij",
+    "certifications": "Certyfikaty",
+    "experience": "Doświadczenie",
+    "languages": "Języki",
+    "memberProfile": "Profil członka załogi",
+    "members": [
+      {
+        "name": "Kapitan Antonio Martínez",
+        "role": "Główny Sternik",
+        "bioShort": "20+ lat żeglugi po Costa Brava. Ekspert w ukrytych kalach i lokalnej pogodzie.",
+        "bioFull": "Antonio urodził się w Lloret de Mar i dorastał między żaglami i sieciami. Z ponad dwoma dekadami doświadczenia, zna każdy zakątek wybrzeża na pamięć. Jest certyfikowanym instruktorem żeglarskim i brał udział w numerososzych regatach śródziemnomorskich.",
+        "certifications": [
+          "Patron Jachtu",
+          "Instruktor Żeglarstwa",
+          "Ratownictwo Morskie",
+          "GWO Sea Survival"
+        ],
+        "experience": [
+          "20 lat na Costa Brava",
+          "5.000+ mil morskich",
+          "100+ prywatnych charterów",
+          "Zwycięzca Regata Costa Brava 2019"
+        ],
+        "languages": [
+          "Hiszpański",
+          "Kataloński",
+          "Angielski",
+          " Francuski"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/antoniomartinez",
+          "instagram": "https://instagram.com/capitan_antonio"
+        }
+      },
+      {
+        "name": "Laura Sánchez",
+        "role": "Szefowa Załogi",
+        "bioShort": "Marine biologist i sternik. Specjalistka w życiu morskim Morza Śródziemnego i przewodnictwie nurkowania.",
+        "bioFull": "Laura łączy swoją pasję za morzem ze swoją formacją naukową. Jako marine biologist, wzbogaca każdą wyprawę o opowieści o faunie i florze morza śródziemnego. Certyfikowana nurkowanie i przewodnictwo nurkowe.",
+        "certifications": [
+          "Patron Embarcaciones de Recreo",
+          "Marine Biologist",
+          "Guida Snorkel",
+          "Rescate Acuático"
+        ],
+        "experience": [
+          "8 lat na catamarans",
+          "Specjalistka w fauna mediterranea",
+          "Przewodnik 500+ snorkels",
+          "Projekt conservacji Posidonia"
+        ],
+        "languages": [
+          "Hiszpański",
+          "Kataloński",
+          "Angielski",
+          "Włoski"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/laurasanchez",
+          "instagram": "https://instagram.com/laura_marina"
+        }
+      },
+      {
+        "name": "Miguel Torres",
+        "role": "Oficer Pokładowy",
+        "bioShort": "Ekspert w manewrach portowych i bezpieczeństwie. Sprawia, że każde załadunek jest płynny i bezpieczny.",
+        "bioFull": "Miguel odpowiada za to, by wszystko działało płynnie a bordo. Od manewrów atracowania po zarządzanie bezpieczeństwem, jego doświadczenie techniczne gwarantuje bezbłędne wyjazdy. Również prowadzi szkolenia z bezpieczeństwa nowym członkom załogi.",
+        "certifications": [
+          "Patron Jachtu",
+          "Operator Radio VHF",
+          "STCW Podstawowe Bezpieczeństwo",
+          "Mantenimiento Motores Marinos"
+        ],
+        "experience": [
+          "12 lat w żadzy handlowej",
+          "Ekspert w manewrach portu",
+          "Formator STCW",
+          "Mantenimiento sistemas a bordo"
+        ],
+        "languages": [
+          "Hiszpański",
+          "Kataloński",
+          "Angielski"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/migueltorres"
+        }
+      },
+      {
+        "name": "Sofia Andersson",
+        "role": "Gosć & Doświadczenie Klienta",
+        "bioShort": "Wielojęzyczna, uważna na każdy szczegół. Zamienia każdą wyprawę w personalizowane doświadczenie.",
+        "bioFull": "Sofia dba o to, by każdy pasażer czuł się wyjątkowy. Od powitania aż po catering personalizowany, jej uważność na szczegóły i jej 5 języków sprawia, że klienci międzynarodowi czują się jak w domu.",
+        "certifications": [
+          "Obsługa Klienta Turystycznego",
+          "Obsługa Żywności",
+          "Ratownictwo",
+          "Protokół Eventów VIP"
+        ],
+        "experience": [
+          "6 lat hotelarstwo żeglowe",
+          "Specjalista VIP & wydarzenia",
+          "5 płynnych języków",
+          "Catering personalizowany 200+ wydarzeń"
+        ],
+        "languages": [
+          "Hiszpański",
+          "Kataloński",
+          "Angielski",
+          " Francuski",
+          "Szwecki",
+          "Niemiecki"
+        ],
+        "social": {
+          "linkedin": "https://linkedin.com/in/sofiaandersson",
+          "instagram": "https://instagram.com/sofia_atsea"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "legal": "Avis Legal",
+    "privacy": "Prywatność",
+    "cookies": "Ciasteczka",
+    "copyright": "© 2025 Catamaran Costa Brava. Wszystkie prawa zastrzeżone.",
+    "madeWith": "Wykonane z ⛵ na Costa Brava"
+  },
+  "languages": {
+    "es": "Español",
+    "ca": "Català",
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pt": "Português",
+    "nl": "Nederlands"
+  },
+  "viewer3d": {
+    "heading": "Statek w trzech wymiarach",
+    "intro": "Skalowy model katamaranu tak, jak płynie: dwa burt, centralny salon i przedni trampolin. Obracaj go, aby zrozumieć rozkład ciężaru i rzeczywistą powierzchnię pokładu przed wejściem na pokład.",
+    "title": "Model 3D katamaranu",
+    "hint": "Przeciągnij, aby obrócić. Z widocznym obiektywem użyj strzałek do orbity i klawiszy + i − do przybliżenia.",
+    "controlsLabel": "Sterowanie widokiem 3D",
+    "rotateLeft": "Skręt na lewo",
+    "rotateRight": "Skręt na prawo",
+    "zoomIn": "Przybliż",
+    "zoomOut": "Oddal",
+    "reset": "Widok początkowy",
+    "fallback": "Ta przeglądarka nie może wyświetlać widoku 3D. Statek jest nadal dostępny na zdjęciach i przy rezerwacji.",
+    "specNote": "Wymiary modelu, który widzisz. Wymiary jednostki potwierdzane są przy rezerwacji.",
+    "specLoa": "Długość",
+    "specBeam": "Szerokość",
+    "specDraft": "Średnica",
+    "specMast": "Sztag"
+  },
+  "facts": {
+    "heading": "Wyjazd w danych",
+    "label1": "Wyjazdy",
+    "value1": "11:00–15:00 · 15:00–19:00",
+    "label2": "Cena",
+    "value2": "50 € za osobę",
+    "label3": "Zawiera",
+    "value3": "Grill, 5 drinków i DJ",
+    "label4": "Pojemność",
+    "value4": "146 miejsc · minimum 5"
+  },
+  "assistant": {
+    "title": "Asystent katamaranu",
+    "open": "Zapytaj asystenta",
+    "close": "Zamknij asystenta",
+    "placeholder": "Napisz pytanie…",
+    "send": "Wyślij",
+    "thinking": "Sprawdzam…",
+    "agentName": "Núria",
+    "agentRole": "Zespół Bluesail",
+    "statusOnline": "Online · odpowiadamy na miejscu",
+    "statusOffline": "Po godzinach · przygotowuję Twoją wiadomość",
+    "typing": "pisanie…",
+    "read": "Przeczytane",
+    "sent": "Wyśłane",
+    "quickReplies": "Szybkie odpowiedzi",
+    "talkHuman": "Porozmawiaj z osobą",
+    "offlineNotice": "Obecnie jesteśmy poza godzinami biura. Podaję dane publikowane i przygotowuję Twoją wiadomość dla zespołu.",
+    "noAnswer": "Nie mam potwierdzonego tego danych. Zamknę to zespół.",
+    "voiceOn": "Czytaj na głos",
+    "voiceOff": "Wycisz głos",
+    "voiceUnavailable": "Ten przeglądarka nie ma dobrej głosu w Twoim języku, więc będę pisać.",
+    "voiceNoMicrosoft": "Głosy systemowe są niskiej jakości na tym urządzeniu; odrzucono ich użycie.",
+    "retry": "Spróbuj ponownie",
+    "deviceOffline": "Brak połączenia. Sprawdź sieć i spróbuj ponownie.",
+    "summaryIntro": "Cześć, przychodzę z asystenta strony.",
+    "disclaimer": "Odpowiedzi oparte na opublikowanych danych operatora. Aby zamówić rezerwację, porozmawiaj z zespołem.",
+    "onRequest": "do sprawdzenia",
+    "fallback": "Nie mam potwierdzonego tego danych. Napisz do nas na WhatsApp, a potwierdzą.",
+    "suggestions": [
+      "Ile kosztuje wyjazd na katamaran?",
+      "Co obejmuje bilet?",
+      "Skąd wypływamy?",
+      "Ile jest miejsc?"
+    ],
+    "answers": {
+      "greeting": "Cześć. Jestem asystentem Katamaran Costa Brava. Mogę pomóc z biletem, embarcadero, harmonogramem i tym, co obejmuje wyjazd.",
+      "prices": "Bilet na wspólny wyjazd kosztuje 50 € za osobę, z czterema godzinami żeglugy, grillowaniem, pięcioma drinkami i DJ-em. Wyjazdy w godzinach 11:00–15:00 i 15:00–19:00. {season}.",
+      "group": "Dla {people} osób trzeba sprawdzić pojemność i ekskluzywność: katamaran pomieści do 146 z minimum 5. Zespół potwierdza najlepszą opcję na WhatsApp: {whatsapp}.",
+      "season": "{season}. Na konkretną datę zespół potwierdza dostępność na WhatsApp: {whatsapp}.",
+      "boarding": "Embarcadero: {boarding}. Tossa, Sant Feliu i Platja d'Aro tylko na wyjazdach ekskluzywnych. Wątpliwości? {whatsapp}.",
+      "duration": "Każdy wyjazd trwa cztery godziny: od 11:00 do 15:00 i od 15:00 do 19:00.",
+      "includes": "Włączona jest grillowana barbecue na pokładzie, pięć drinków na osobę i nieograniczona woda, DJ i muzyka podczas żeglugi. Dostępna alternatywa wegetariańska/wegan przy zgłoszeniu z dwudniowym wyprzedzeniem.",
+      "private": "Wspólny wyjazd towarzyszy innym grupom tej samej wieku; dostępne są również grupy i wyjazdy świąteczne w ekskluzywności. Co Ci odpowiada?",
+      "capacity": "Pojemność 146 miejsc i minimum 5 na wyjazd.",
+      "music": "Muzykę ustawia DJ na pokładzie podczas żeglugi w obie strony.",
+      "booking": "Rezerwacja online przez silnik rezerwacyjny lub na WhatsApp {whatsapp}. Biuro w Lloret obsługuje od 10:30 do 13:00 i od 16:30 do 20:00, od poniedziałku do soboty.",
+      "cancel": "Warunki anulowania i w przypadku niepogody potwierdza zespół przed rezerwacją: {whatsapp} lub {phone}.",
+      "accessible": "W sprawie dostępności warto skonsultować się z zespołem przed rezerwacją: {whatsapp} lub {phone}.",
+      "human": "Pomaga osoba na {whatsapp}, w numerze {phone} lub na {email}."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "defaults": {
+    "standard": "WCAG2AA",
+    "level": "A,AA",
+    "timeout": 30000,
+    "wait": 1000,
+    "headers": {
+      "User-Agent": "pa11y/6.2.0 (accessibility testing)"
+    }
+  },
+  "urls": [
+    "http://localhost:8080/es/",
+    "http://localhost:8080/en/",
+    "http://localhost:8080/ca/",
+    "http://localhost:8080/fr/",
+    "http://localhost:8080/de/",
+    "http://localhost:8080/it/",
+    "http://localhost:8080/pt/",
+    "http://localhost:8080/nl/"
+  ]
+}
