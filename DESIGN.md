@@ -105,7 +105,7 @@
 
 **Container:**
 - Max width: `--container-max: 1200px`
-- Padding: `--container-padding: 0.92` (92% viewport)
+- Padding: `--container-padding: 92%` (92% viewport)
 
 ---
 

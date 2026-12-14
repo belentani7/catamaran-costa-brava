@@ -157,3 +157,9 @@ test('newsletter acknowledges a successful configured response', async () => {
   assert.equal(fixture.resets(), 1);
   assert.equal(fixture.toasts.at(-1).type, 'success');
 });
+
+
+test('container width token is a percentage', () => {
+  const css = fs.readFileSync(path.join(root, 'src/assets/css/tokens.css'), 'utf8');
+  assert.match(css, /--container-padding:\s*92%;/);
+});

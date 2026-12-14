@@ -83,7 +83,7 @@
 
   /* Container */
   --container-max: 1200px;
-  --container-padding: 0.92; /* 92% */
+  --container-padding: 92%; /* 92% */
 
   /* Border Radius */
   --radius-sm: 4px;
