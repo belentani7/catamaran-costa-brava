@@ -1,5 +1,8 @@
 # Catamaran Costa Brava
 
+> **BlueSails Fleet OS:** [https://bluesails-phone.vercel.app](https://bluesails-phone.vercel.app) — menú de todas las webs de la flota · **Web:** https://catamaran-costa-brava.vercel.app · **Repositorio:** belentani7/catamaran-costa-brava · © 2026 Todos los derechos reservados (UNLICENSED, sin licencia libre)
+
+
 > **Multi-language static site for sailing experiences on the Costa Brava**  
 > Built with Eleventy (11ty) · Accessible by default · Production-ready
 
