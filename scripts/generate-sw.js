@@ -12,8 +12,8 @@ const SW_TEMPLATE = `/* ========================================================
    ========================================================================== */
 
 const CACHE_NAME = 'catamaran-costa-brava-v{{VERSION}}';
-const STATIC_CACHE = 'static-v{{VERSION}}';
-const DYNAMIC_CACHE = 'dynamic-v{{VERSION}}';
+const STATIC_CACHE = 'catamaran-costa-brava-static-v{{VERSION}}';
+const DYNAMIC_CACHE = 'catamaran-costa-brava-dynamic-v{{VERSION}}';
 
 // Assets to cache on install
 const STATIC_ASSETS = [
@@ -47,7 +47,7 @@ self.addEventListener('activate', (event) => {
       .then((cacheNames) => {
         return Promise.all(
           cacheNames
-            .filter((name) => name !== STATIC_CACHE && name !== DYNAMIC_CACHE)
+            .filter((name) => name.startsWith('catamaran-costa-brava-') && name !== STATIC_CACHE && name !== DYNAMIC_CACHE)
             .map((name) => caches.delete(name))
         );
       })
@@ -63,16 +63,8 @@ self.addEventListener('fetch', (event) => {
   // Skip non-GET requests
   if (request.method !== 'GET') return;
 
-  // Skip cross-origin requests (except allowed)
-  if (url.origin !== location.origin) {
-    // Allow Google Fonts, maps, WhatsApp
-    if (!url.hostname.includes('fonts.googleapis.com') &&
-        !url.hostname.includes('fonts.gstatic.com') &&
-        !url.hostname.includes('maps.google.com') &&
-        !url.hostname.includes('wa.me')) {
-      return;
-    }
-  }
+  // Never cache cross-origin resources or reservation requests.
+  if (url.origin !== location.origin) return;
 
   // HTML pages - Network first, fallback to cache
   if (request.headers.get('accept')?.includes('text/html')) {
@@ -108,7 +100,7 @@ async function networkFirstStrategy(request, cacheName) {
     if (cached) return cached;
     // Return offline page for HTML requests
     if (request.headers.get('accept')?.includes('text/html')) {
-      return cache.match('/es/') || new Response('Offline', { status: 503 });
+      return (await cache.match('/es/')) || new Response('Offline', { status: 503 });
     }
     throw error;
   }
