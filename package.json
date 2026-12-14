@@ -28,7 +28,7 @@
     "pwa"
   ],
   "author": "BELENTANI",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1",
     "@11ty/eleventy-img": "^4.0.0",
