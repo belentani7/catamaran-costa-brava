@@ -263,7 +263,7 @@ Extend `src/assets/css/base.css` with new component classes following BEM naming
 
 ## 📄 License
 
-MIT License — see [LICENSE](LICENSE) for details.
+All rights reserved — see [LICENSE](LICENSE) for details.
 
 ## 🤝 Contributing
 
