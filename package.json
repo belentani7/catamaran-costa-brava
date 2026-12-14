@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "eleventy --serve",
-    "build": "eleventy",
-    "build:prod": "node -e \"process.env.NODE_ENV='production';require('@11ty/eleventy/cmd.js')\"",
+    "build": "eleventy && node scripts/generate-sw.js",
+    "build:prod": "npm run build",
     "preview": "npx serve _site",
     "lint:html": "htmlhint _site/**/*.html",
     "lint:css": "stylelint src/assets/css",
