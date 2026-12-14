@@ -448,12 +448,41 @@ const ComponentImports = {
     }
   }
 
+  // Bind the assistant independently of optional translation and booking services.
+  function initAssistant() {
+    const root = $('[data-assistant]');
+    const launcher = root?.querySelector('[data-assistant-open]');
+    if (!launcher || launcher.dataset.bound === 'true') return;
+    launcher.dataset.bound = 'true';
+    let loading = false;
+    async function openAssistant(event) {
+      event.preventDefault();
+      if (loading) return;
+      loading = true;
+      launcher.setAttribute('aria-busy', 'true');
+      try {
+        const { AIAssistant } = await import('./components/AIAssistant.js');
+        const instance = new AIAssistant(root).init();
+        launcher.removeEventListener('click', openAssistant);
+        await instance.open();
+      } catch (error) {
+        console.warn('[Catamaran] Assistant unavailable:', error);
+      } finally {
+        loading = false;
+        launcher.removeAttribute('aria-busy');
+      }
+    }
+    launcher.addEventListener('click', openAssistant);
+  }
+
   // ---------- Initialize All ----------
   async function init() {
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', init);
       return;
     }
+
+    initAssistant();
 
     // Load translations first
     await loadTranslations();

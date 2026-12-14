@@ -52,7 +52,7 @@ test('startup passes localized data and observes sections and rendered cards', a
   const received = [];
   let release;
   const response = new Promise(resolve => { release = resolve; });
-  const components = Object.fromEntries(['Testimonials', 'Newsletter', 'Crew', 'Catamaran3D', 'FareHarbor'].map(name => [name, class {
+  const components = Object.fromEntries(['Testimonials', 'Newsletter', 'Crew', 'Catamaran3D', 'FareHarbor', 'AIAssistant'].map(name => [name, class {
     constructor(container, translations) {
       received.push(translations);
       if (name === 'Crew') nodes[2].classList.add('reveal');
@@ -92,7 +92,7 @@ test('startup passes localized data and observes sections and rendered cards', a
     importCount += 1;
     return 'Promise.resolve({ ' + name + ': components.' + name + ' })';
   });
-  assert.equal(importCount, 6, 'all six lazy imports are represented in the fixture');
+  assert.equal(importCount, 7, 'all seven lazy imports are represented in the fixture');
   vm.runInNewContext(fixtureSource, context, { filename: 'main.js' });
   assert.ok(context.window.Catamaran, 'application owns startup before fetch finishes');
   release({ ok: true, json: async () => ({ site: { name: 'Catamaran' } }) });
