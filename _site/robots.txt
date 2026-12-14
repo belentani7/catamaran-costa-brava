@@ -1,0 +1,14 @@
+# Catamaran Costa Brava — Robots.txt
+# Allow all crawlers
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://catamaran-costabrava.com/sitemap.xml
+
+# Host
+Host: https://catamaran-costabrava.com
+
+# Crawl-delay (optional, be respectful)
+Crawl-delay: 10

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <meta name="description" content="Upptäck Costa Brava med seglingsfärjor, från Llorets stränder till medelhavskajor.">
+  <meta name="theme-color" content="#062b3c">
+  <link rel="canonical" href="https://catamaran-costabrava.com/es/">
+  
+  <link rel="alternate" hreflang="es" href="https://catamaran-costabrava.com/es/">
+  
+  <link rel="alternate" hreflang="ca" href="https://catamaran-costabrava.com/ca/">
+  
+  <link rel="alternate" hreflang="en" href="https://catamaran-costabrava.com/en/">
+  
+  <link rel="alternate" hreflang="fr" href="https://catamaran-costabrava.com/fr/">
+  
+  <link rel="alternate" hreflang="de" href="https://catamaran-costabrava.com/de/">
+  
+  <link rel="alternate" hreflang="it" href="https://catamaran-costabrava.com/it/">
+  
+  <link rel="alternate" hreflang="pt" href="https://catamaran-costabrava.com/pt/">
+  
+  <link rel="alternate" hreflang="nl" href="https://catamaran-costabrava.com/nl/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://catamaran-costabrava.com/es/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Katamaran Costa Brava · Lloret de Mar · Costa Brava">
+  <meta property="og:description" content="Upptäck Costa Brava med seglingsfärjor, från Llorets stränder till medelhavskajor.">
+  <meta property="og:url" content="https://catamaran-costabrava.com/es/">
+  <meta property="og:image" content="https://catamaran-costabrava.com/es/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Katamaran Costa Brava · Lloret de Mar · Costa Brava">
+  <meta name="twitter:description" content="Upptäck Costa Brava med seglingsfärjor, från Llorets stränder till medelhavskajor.">
+
+  <title>Katamaran Costa Brava · Lloret de Mar · Costa Brava</title>
+
+  <!-- Preconnect for external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://wa.me" crossorigin>
+  <link rel="preconnect" href="https://maps.google.com" crossorigin>
+
+  <!-- Preload critical CSS -->
+  <link rel="preload" href="/assets/css/tokens.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/assistant.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/assistant.css">
+  </noscript>
+
+  <!-- Critical CSS inlined for fastest render -->
+  <style>/* ==========================================================================
+   Catamaran Costa Brava — Design Tokens
+   Single source of truth for colors, spacing, typography, motion
+   ========================================================================== */
+
+:root {
+  /* Color — Brand */
+
+  /* accent es color de TEXTO e interfaz: 5,6:1 sobre paper y panel.
+     on-accent es el texto que se apoya sobre un relleno de acento. */
+  --color-brand-deep: #062b3c;
+  --color-brand-accent: #0d6b66;
+  --color-brand-accent-hover: #0a5b57;
+  --color-brand-accent-light: #e8f4f3;
+  --color-on-accent: #fff;
+  --color-field: #fff;
+
+  /* Hero art — mundo diurno mediterráneo */
+  --hero-sky-top: #73c6cd;
+  --hero-sky-bottom: #fff0c8;
+  --hero-sea-top: #0d7188;
+  --hero-sea-bottom: #052b43;
+  --hero-sun: #fff0c8;
+  --hero-land: #0b2934;
+
+  /* Fondo del visor 3D antes del primer fotograma */
+  --stage-sky-top: #22485c;
+  --stage-sky-mid: #7ea8b4;
+  --stage-sky-bottom: #b9d2d8;
+
+  /* Color — Neutral */
+  --color-paper: #f7f5ef;
+  --color-panel: #fffefa;
+  --color-ink: #0b2934;
+  --color-muted: #52666b;
+  --color-line: #d5dfda;
+  --color-white: #fff;
+
+  /* Color — Semantic */
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+  --color-warning: #854d0e;
+  --color-warning-bg: #fef3c7;
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+  --color-focus: #0d6b66;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+  --font-serif: georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, sfmono-regular, "SF Mono", menlo, consolas, monospace;
+  --font-size-fluid-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --font-size-fluid-sm: clamp(0.875rem, 0.825rem + 0.25vw, 1rem);
+  --font-size-fluid-base: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+  --font-size-fluid-lg: clamp(1.125rem, 1.025rem + 0.5vw, 1.25rem);
+  --font-size-fluid-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --font-size-fluid-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --font-size-fluid-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --font-size-fluid-4xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --line-height-tight: 1.04;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Container */
+  --container-max: 1200px;
+  --container-padding: 0.92; /* 92% */
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 5%);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 10%), 0 4px 6px -4px rgb(0 0 0 / 10%);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 10%), 0 8px 10px -6px rgb(0 0 0 / 10%);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 500;
+  --z-toast: 600;
+
+  /* Motion */
+  --motion-reduce: 0.01ms;
+}
+
+/* Dark mode support (optional - for future) */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #0b2934;
+    --color-panel: #113040;
+    --color-ink: #f7f5ef;
+    --color-muted: #94a3b8;
+    --color-line: #35485a;
+    --color-brand-accent: #4fd1c5;
+    --color-brand-accent-hover: #6ee0d6;
+    --color-brand-accent-light: #0d3b3a;
+    --color-on-accent: #062b3c;
+    --color-field: #0a2230;
+
+    /* Hero art — mundo nocturno: la misma costa a la hora azul */
+    --hero-sky-top: #0e2b3d;
+    --hero-sky-bottom: #2b5a6b;
+    --hero-sea-top: #0a3d4d;
+    --hero-sea-bottom: #041a26;
+    --hero-sun: #e8f4f3;
+    --hero-land: #03141d;
+    --stage-sky-top: #08202d;
+    --stage-sky-mid: #16455a;
+    --stage-sky-bottom: #1d5568;
+    --color-focus: #4fd1c5;
+    --color-success: #4ade80;
+    --color-success-bg: #0f2f20;
+    --color-warning: #fbbf24;
+    --color-warning-bg: #33270a;
+    --color-error: #fca5a5;
+    --color-error-bg: #3a1414;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: var(--motion-reduce);
+    --transition-base: var(--motion-reduce);
+    --transition-slow: var(--motion-reduce);
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--motion-reduce) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--motion-reduce) !important;
+    scroll-behavior: auto !important;
+  }
+}</style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TourOperator",
+  "name": "Katamaran Costa Brava",
+  "description": "Upptäck Costa Brava med seglingsfärjor, från Llorets stränder till medelhavskajor.",
+  "url": "https://catamaran-costabrava.com/es/",
+  "telephone": "+34 657 852 904",
+  "email": "info@bluesailcostabrava.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lloret de Mar",
+    "addressRegion": "Catalunya",
+    "addressCountry": "ES"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Shared Catamaran Tour",
+      "description": "3-hour departure into the turquoise coves of Lloret. Includes swimming in a crystal cove, snorkelling and a welcome drink.",
+      "price": "50",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}</script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M19 3L4 29H19ZM23 10L36 29H23Z' fill='%23107f79'/%3E%3Cpath d='M3 32Q20 39 37 32' fill='none' stroke='%23107f79' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M19 3L4 29H19ZM23 10L36 29H23Z' fill='%23107f79'/%3E%3Cpath d='M3 32Q20 39 37 32' fill='none' stroke='%23107f79' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(reg => console.log('[SW] Registered:', reg.scope))
+          .catch(err => console.warn('[SW] Registration failed:', err));
+      });
+    }
+  </script>
+</head>
+<body class="sailing">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" role="banner">
+  <div class="container nav">
+    <a href="#main" class="brand" aria-label="Katamaran Costa Brava - Inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <path d="M19 3L4 29H19ZM23 10L36 29H23Z" fill="currentColor"/>
+        <path d="M3 32Q20 39 37 32" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span class="brand-text">
+        Katamaran Costa Brava
+        <small class="brand-subtitle">Lloret de Mar · Costa Brava</small>
+      </span>
+    </a>
+
+    <nav id="navlinks" class="nav-links" aria-label="Upplevelser">
+      <a href="#experiencias">Upplevelser</a>
+      <a href="#embarque">Ombordstignande</a>
+      <a href="#faq">Vanliga frågor</a>
+      <a href="#contacto">Kontakt</a>
+    </nav>
+
+    <select
+      id="language"
+      class="lang-select"
+      aria-label="Language"
+      autocomplete="off"
+    >
+      
+      <option value="/es/index.html" >Español</option>
+      
+      <option value="/ca/index.html" >Català</option>
+      
+      <option value="/en/index.html" >English</option>
+      
+      <option value="/fr/index.html" >Français</option>
+      
+      <option value="/de/index.html" >Deutsch</option>
+      
+      <option value="/it/index.html" >Italiano</option>
+      
+      <option value="/pt/index.html" >Português</option>
+      
+      <option value="/nl/index.html" >Nederlands</option>
+      
+    </select>
+
+    <button
+      class="mobile-toggle"
+      id="menu"
+      aria-label="Upplevelser"
+      aria-expanded="false"
+      aria-controls="navlinks"
+      type="button"
+    >☰</button>
+
+    <a href="#contacto" class="btn btn-primary">Planera din utflykt</a>
+  </div>
+</header>
+
+  <main id="main" tabindex="-1">
+    
+
+<section class="section" style="min-height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center;" aria-labelledby="not-found-title">
+  <div class="container">
+    <div style="max-width: 500px; margin: 0 auto;">
+      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="var(--color-brand-accent)" stroke-width="1.5" style="margin-bottom: var(--space-6);" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 8v4M12 16h.01"/>
+      </svg>
+
+      <h1 id="not-found-title" style="margin-bottom: var(--space-4); font-size: var(--font-size-fluid-4xl);">
+        Page not found
+      </h1>
+
+      <p class="lead" style="margin-bottom: var(--space-8);">
+        
+        Sorry, the page you're looking for doesn't exist or has been moved.
+        
+      </p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center;">
+        <a href="/sv/" class="btn btn-primary">
+          ← Back to home
+        </a>
+        <a href="/sv/#contacto" class="btn btn-outline">
+          Contact
+        </a>
+      </div>
+
+      <p class="small" style="margin-top: var(--space-6); color: var(--color-muted);">
+        
+        Lost? Check our <a href="/sv/#experiences" style="color: var(--color-brand-accent);">experiences</a> or <a href="/sv/#boarding" style="color: var(--color-brand-accent);">boarding points</a>.
+        
+      </p>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+  <div class="container footer-content">
+    <div>
+      <p class="footer-brand">Katamaran Costa Brava</p>
+      <p class="footer-made">Made with ⛵ on the Costa Brava</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Right of access">
+      <a href="#">Right of access</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </nav>
+
+    <p class="footer-copyright">© 2025 Catamaran Costa Brava. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- JavaScript -->
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
