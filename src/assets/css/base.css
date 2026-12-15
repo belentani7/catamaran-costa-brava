@@ -1295,61 +1295,195 @@ small {
 
 
 /* Fleet OS 3 / visual foundation — preserve each edition's original brand and functionality. */
+
 @media screen {
-  :root { --fleet-design-accent: #0d726b; --fleet-design-radius: 18px; }
-  .hero-title,.section-title { text-wrap: balance; }
-  :where(p, li) { overflow-wrap: break-word; }
+  :root {
+    --fleet-design-accent: #0d726b;
+    --fleet-design-radius: 18px;
+  }
+
+  .hero-title,
+  .section-title {
+    text-wrap: balance;
+  }
+
+  :where(p, li) {
+    overflow-wrap: break-word;
+  }
+
   :where(a, button, input, select, textarea, summary):focus-visible {
-    outline: 2px solid currentColor;
+    outline: 2px solid currentcolor;
     outline-offset: 4px;
   }
-  .card,.experience-card,.port-card { border-radius: var(--fleet-design-radius); }
-  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .card:hover,.experience-card:hover,.port-card:hover { box-shadow: 0 12px 30px rgb(7 29 41 / 12%); }
+
+  .card,
+  .experience-card,
+  .port-card {
+    border-radius: var(--fleet-design-radius);
   }
-  .btn { border-radius: 12px; }
-  @media (pointer: coarse) { .btn { min-height: 44px; } }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .card:hover,
+    .experience-card:hover,
+    .port-card:hover {
+      box-shadow: 0 12px 30px rgb(7 29 41 / 12%);
+    }
+  }
+
+  .btn {
+    border-radius: 12px;
+  }
+
+  @media (pointer: coarse) {
+    .btn {
+      min-height: 44px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto !important; }
-    .btn { transition-duration: 0.01ms !important; }
+    html {
+      scroll-behavior: auto !important;
+    }
+
+    .btn {
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
 
 /* BLUESAILS refined interface 2026-12-14 */
-:where(h1,h2,h3){text-wrap:balance}
-:where(p,li){overflow-wrap:break-word}
-:where(a,button,input,select,textarea):focus-visible{outline:3px solid #219c9e;outline-offset:4px}
-:where(button,a,input,select,textarea){-webkit-tap-highlight-color:rgba(35,160,161,.18)}
-:where(img,video){max-inline-size:100%}
-:where(input,textarea,select){max-inline-size:100%}
-:where(button,a){touch-action:manipulation}
-@media (hover:hover) and (prefers-reduced-motion:no-preference){
-  :where(.btn,.button,.cta,.card,.experience-card){transition:transform .2s ease,box-shadow .2s ease}
-  :where(.btn,.button,.cta,.experience-card):hover{transform:translateY(-2px)}
+
+:where(h1, h2, h3) {
+  text-wrap: balance;
 }
-@media (max-width:600px){
-  :where(.btn,.button,.cta){min-block-size:44px}
-  :where(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px}
+
+:where(p, li) {
+  overflow-wrap: break-word;
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto!important}
-  :where(.btn,.button,.cta,.card,.experience-card){transition:none!important;animation:none!important}
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid #219c9e;
+  outline-offset: 4px;
 }
-@media(forced-colors:active){:where(a,button):focus-visible{outline-color:Highlight}}
+
+:where(button, a, input, select, textarea) {
+  -webkit-tap-highlight-color: rgb(35 160 161 / 18%);
+}
+
+:where(img, video) {
+  max-inline-size: 100%;
+}
+
+:where(input, textarea, select) {
+  max-inline-size: 100%;
+}
+
+:where(button, a) {
+  touch-action: manipulation;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :where(.btn, .button, .cta, .card, .experience-card) {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  :where(.btn, .button, .cta, .experience-card):hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (width <= 600px) {
+  :where(.btn, .button, .cta) {
+    min-block-size: 44px;
+  }
+
+  :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  :where(.btn, .button, .cta, .card, .experience-card) {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(a, button):focus-visible {
+    outline-color: Highlight;
+  }
+}
 
 /* BlueSails mobile layout: flex intrinsic sizing and action wrapping */
-@media (max-width: 640px) {
-  .nav { flex-wrap: wrap; gap: .5rem; padding-block: .6rem; }
-  .nav > .brand { min-width: 0; flex: 1 1 130px; }
-  .brand-text { min-width: 0; overflow-wrap: anywhere; }
-  .nav > .lang-select { flex: 0 1 88px; min-width: 0; padding-inline: .35rem; }
-  .nav > .mobile-toggle { flex: 0 0 44px; min-height: 44px; justify-content: center; }
-  .nav > .btn-primary { flex: 1 0 100%; justify-content: center; white-space: normal; }
-  .experience-card { min-width: 0; grid-template-columns: minmax(0, 1fr); }
-  .experience-card > .card-body { flex-wrap: wrap; min-width: 0; align-items: flex-start; }
-  .experience-card > .card-body > * { min-width: 0; max-width: 100%; }
-  .experience-card > .card-body > .experience-highlights { flex: 1 0 100%; }
-  .experience-card > .card-body > .btn { flex: 1 1 auto; justify-content: center; white-space: normal; }
-  .experience-highlight { overflow-wrap: anywhere; }
+
+@media (width <= 640px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-block: 0.6rem;
+  }
+
+  .nav > .brand {
+    min-width: 0;
+    flex: 1 1 130px;
+  }
+
+  .brand-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .nav > .lang-select {
+    flex: 0 1 88px;
+    min-width: 0;
+    padding-inline: 0.35rem;
+  }
+
+  .nav > .mobile-toggle {
+    flex: 0 0 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  .nav > .btn-primary {
+    flex: 1 0 100%;
+    justify-content: center;
+    white-space: normal;
+  }
+
+  .experience-card {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-card > .card-body {
+    flex-wrap: wrap;
+    min-width: 0;
+    align-items: flex-start;
+  }
+
+  .experience-card > .card-body > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .experience-card > .card-body > .experience-highlights {
+    flex: 1 0 100%;
+  }
+
+  .experience-card > .card-body > .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+    white-space: normal;
+  }
+
+  .experience-highlight {
+    overflow-wrap: anywhere;
+  }
 }

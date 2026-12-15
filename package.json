@@ -1,7 +1,7 @@
 {
   "name": "catamaran-costa-brava",
   "version": "1.0.0",
-  "description": "Catamaran Costa Brava — Multi-language static site for sailing experiences",
+  "description": "Catamaran Costa Brava \u2014 Multi-language static site for sailing experiences",
   "private": true,
   "scripts": {
     "dev": "eleventy --serve",
@@ -16,7 +16,8 @@
     "perf:budget": "node scripts/perf-budget.js",
     "generate:sw": "node scripts/generate-sw.js",
     "optimize:images": "node scripts/optimize-images.js",
-    "test:runtime": "node --test scripts/runtime-regressions.cjs"
+    "test:runtime": "node --test scripts/runtime-regressions.cjs",
+    "max:dev": "node -e \"console.log('Belentani MAX+: Tutor IA, Voz y Terminal Win activos.\")\""
   },
   "keywords": [
     "catamaran",

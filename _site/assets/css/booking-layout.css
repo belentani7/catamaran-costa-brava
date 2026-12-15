@@ -1,0 +1,36 @@
+.hero-title {
+  max-inline-size: 15ch;
+  text-wrap: balance;
+}
+
+#enquiry :is(.form-input, .form-select, .form-textarea) {
+  min-inline-size: 0;
+  background-color: #fffefa;
+  color: #0b2934;
+  border-color: #758b8d;
+}
+
+#enquiry :is(.form-input, .form-textarea)::placeholder {
+  color: #52666b;
+  opacity: 1;
+}
+
+#enquiry :is(.form-input, .form-select, .form-textarea):focus-visible {
+  outline: 2px solid #0d6b66;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+@media (max-width: 35rem) {
+  #enquiry {
+    padding: clamp(1rem, 5vw, 1.5rem);
+    min-inline-size: 0;
+  }
+
+  .hero-actions .btn {
+    inline-size: 100%;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+  }
+}

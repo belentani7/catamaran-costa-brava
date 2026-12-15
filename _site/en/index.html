@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <meta name="description" content="Discover the Costa Brava by sail, from Lloret de Mar beaches to its Mediterranean coves.">
+  <meta name="theme-color" content="#062b3c">
+  
+  
+  
+  <link rel="canonical" href="https://catamaran-costabrava.com/en/">
+  
+  <link rel="alternate" hreflang="ca" href="https://catamaran-costabrava.com/ca/">
+  
+  <link rel="alternate" hreflang="de" href="https://catamaran-costabrava.com/de/">
+  
+  <link rel="alternate" hreflang="en" href="https://catamaran-costabrava.com/en/">
+  
+  <link rel="alternate" hreflang="es" href="https://catamaran-costabrava.com/es/">
+  
+  <link rel="alternate" hreflang="fr" href="https://catamaran-costabrava.com/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://catamaran-costabrava.com/it/">
+  
+  <link rel="alternate" hreflang="nl" href="https://catamaran-costabrava.com/nl/">
+  
+  <link rel="alternate" hreflang="pl" href="https://catamaran-costabrava.com/pl/">
+  
+  <link rel="alternate" hreflang="pt" href="https://catamaran-costabrava.com/pt/">
+  
+  <link rel="alternate" hreflang="ru" href="https://catamaran-costabrava.com/ru/">
+  
+  <link rel="alternate" hreflang="sv" href="https://catamaran-costabrava.com/sv/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://catamaran-costabrava.com/es/">
+  
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Catamaran Costa Brava · Lloret de Mar · Costa Brava">
+  <meta property="og:description" content="Discover the Costa Brava by sail, from Lloret de Mar beaches to its Mediterranean coves.">
+  <meta property="og:url" content="https://catamaran-costabrava.com/en/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Catamaran Costa Brava · Lloret de Mar · Costa Brava">
+  <meta name="twitter:description" content="Discover the Costa Brava by sail, from Lloret de Mar beaches to its Mediterranean coves.">
+
+  <title>Catamaran Costa Brava · Lloret de Mar · Costa Brava</title>
+
+  <!-- Preconnect for external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://wa.me" crossorigin>
+  <link rel="preconnect" href="https://maps.google.com" crossorigin>
+
+  <!-- Preload critical CSS -->
+  <link rel="preload" href="/assets/css/tokens.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/assistant.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/assistant.css">
+  </noscript>
+
+  <link rel="stylesheet" href="/assets/css/booking-layout.css">
+
+  <!-- Critical CSS inlined for fastest render -->
+  <style>/* ==========================================================================
+   Catamaran Costa Brava — Design Tokens
+   Single source of truth for colors, spacing, typography, motion
+   ========================================================================== */
+
+:root {
+  /* Color — Brand */
+
+  /* accent es color de TEXTO e interfaz: 5,6:1 sobre paper y panel.
+     on-accent es el texto que se apoya sobre un relleno de acento. */
+  --color-brand-deep: #062b3c;
+  --color-brand-accent: #0d6b66;
+  --color-brand-accent-hover: #0a5b57;
+  --color-brand-accent-light: #e8f4f3;
+  --color-on-accent: #fff;
+  --color-field: #fff;
+
+  /* Hero art — mundo diurno mediterráneo */
+  --hero-sky-top: #73c6cd;
+  --hero-sky-bottom: #fff0c8;
+  --hero-sea-top: #0d7188;
+  --hero-sea-bottom: #052b43;
+  --hero-sun: #fff0c8;
+  --hero-land: #0b2934;
+
+  /* Fondo del visor 3D antes del primer fotograma */
+  --stage-sky-top: #22485c;
+  --stage-sky-mid: #7ea8b4;
+  --stage-sky-bottom: #b9d2d8;
+
+  /* Color — Neutral */
+  --color-paper: #f7f5ef;
+  --color-panel: #fffefa;
+  --color-ink: #0b2934;
+  --color-muted: #52666b;
+  --color-line: #d5dfda;
+  --color-white: #fff;
+
+  /* Color — Semantic */
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+  --color-warning: #854d0e;
+  --color-warning-bg: #fef3c7;
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+  --color-focus: #0d6b66;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+  --font-serif: georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, sfmono-regular, "SF Mono", menlo, consolas, monospace;
+  --font-size-fluid-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --font-size-fluid-sm: clamp(0.875rem, 0.825rem + 0.25vw, 1rem);
+  --font-size-fluid-base: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+  --font-size-fluid-lg: clamp(1.125rem, 1.025rem + 0.5vw, 1.25rem);
+  --font-size-fluid-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --font-size-fluid-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --font-size-fluid-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --font-size-fluid-4xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --line-height-tight: 1.04;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Container */
+  --container-max: 1200px;
+  --container-padding: 92%; /* 92% */
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 5%);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 10%), 0 4px 6px -4px rgb(0 0 0 / 10%);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 10%), 0 8px 10px -6px rgb(0 0 0 / 10%);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 500;
+  --z-toast: 600;
+
+  /* Motion */
+  --motion-reduce: 0.01ms;
+}
+
+/* Dark mode support (optional - for future) */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #0b2934;
+    --color-panel: #113040;
+    --color-ink: #f7f5ef;
+    --color-muted: #94a3b8;
+    --color-line: #35485a;
+    --color-brand-accent: #4fd1c5;
+    --color-brand-accent-hover: #6ee0d6;
+    --color-brand-accent-light: #0d3b3a;
+    --color-on-accent: #062b3c;
+    --color-field: #0a2230;
+
+    /* Hero art — mundo nocturno: la misma costa a la hora azul */
+    --hero-sky-top: #0e2b3d;
+    --hero-sky-bottom: #2b5a6b;
+    --hero-sea-top: #0a3d4d;
+    --hero-sea-bottom: #041a26;
+    --hero-sun: #e8f4f3;
+    --hero-land: #03141d;
+    --stage-sky-top: #08202d;
+    --stage-sky-mid: #16455a;
+    --stage-sky-bottom: #1d5568;
+    --color-focus: #4fd1c5;
+    --color-success: #4ade80;
+    --color-success-bg: #0f2f20;
+    --color-warning: #fbbf24;
+    --color-warning-bg: #33270a;
+    --color-error: #fca5a5;
+    --color-error-bg: #3a1414;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: var(--motion-reduce);
+    --transition-base: var(--motion-reduce);
+    --transition-slow: var(--motion-reduce);
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--motion-reduce) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--motion-reduce) !important;
+    scroll-behavior: auto !important;
+  }
+}</style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TourOperator",
+  "name": "Catamaran Costa Brava",
+  "description": "Discover the Costa Brava by sail, from Lloret de Mar beaches to its Mediterranean coves.",
+  "url": "https://catamaran-costabrava.com/es/",
+  "telephone": "+34 657 852 904",
+  "email": "info@bluesailcostabrava.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lloret de Mar",
+    "addressRegion": "Catalunya",
+    "addressCountry": "ES"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Shared Catamaran Tour",
+      "description": "3-hour trip through Lloret's turquoise coves. Includes swim in crystal-clear cove, snorkel & welcome drink.",
+      "price": "50",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}</script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M19 3L4 29H19ZM23 10L36 29H23Z' fill='%23107f79'/%3E%3Cpath d='M3 32Q20 39 37 32' fill='none' stroke='%23107f79' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M19 3L4 29H19ZM23 10L36 29H23Z' fill='%23107f79'/%3E%3Cpath d='M3 32Q20 39 37 32' fill='none' stroke='%23107f79' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(reg => console.log('[SW] Registered:', reg.scope))
+          .catch(err => console.warn('[SW] Registration failed:', err));
+      });
+    }
+  </script>
+</head>
+<body class="sailing">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+<header class="header" role="banner">
+  <div class="container nav">
+    <a href="/en/" class="brand" aria-label="Catamaran Costa Brava - Inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <path d="M19 3L4 29H19ZM23 10L36 29H23Z" fill="currentColor"/>
+        <path d="M3 32Q20 39 37 32" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <span class="brand-text">
+        Catamaran Costa Brava
+        <small class="brand-subtitle">Lloret de Mar · Costa Brava</small>
+      </span>
+    </a>
+
+    <nav id="navlinks" class="nav-links" aria-label="Experiences">
+      <a href="/en/#experiencias">Experiences</a>
+      <a href="/en/#embarque">Boarding</a>
+      <a href="/en/#faq">FAQ</a>
+      <a href="/en/#contacto">Contact</a>
+    </nav>
+
+    <select
+      id="language"
+      class="lang-select"
+      aria-label="Language"
+      autocomplete="off"
+    >
+      
+      <option value="/es/index.html" >Español</option>
+      
+      <option value="/ca/index.html" >Català</option>
+      
+      <option value="/en/index.html" selected>English</option>
+      
+      <option value="/fr/index.html" >Français</option>
+      
+      <option value="/de/index.html" >Deutsch</option>
+      
+      <option value="/it/index.html" >Italiano</option>
+      
+      <option value="/pt/index.html" >Português</option>
+      
+      <option value="/nl/index.html" >Nederlands</option>
+      
+    </select>
+
+    <button
+      class="mobile-toggle"
+      id="menu"
+      aria-label="Experiences"
+      aria-expanded="false"
+      aria-controls="navlinks"
+      type="button"
+    >☰</button>
+
+    <a href="/en/#contacto" class="btn btn-primary">Plan your trip</a>
+  </div>
+</header>
+
+  <main id="main" tabindex="-1">
+    
+
+<!-- Hero Section -->
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="hero-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sky-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sky-bottom)"/>
+      </linearGradient>
+      <linearGradient id="sea" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sea-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sea-bottom)"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#sky)"/>
+    <circle cx="1000" cy="150" r="100" style="fill: var(--hero-sun)" opacity=".92"/>
+    <!-- Simplified catamaran silhouette -->
+    <g style="fill: var(--hero-land)" opacity="0.9">
+      <path d="M100 520 L100 380 200 340 320 420 450 390 600 500Z"/>
+      <path d="M1100 530 V360 L980 400 900 470 810 485 700 530Z"/>
+    </g>
+    <!-- Waves -->
+    <path d="M0 550 Q300 480 600 550 T1200 550 V800 H0Z" fill="url(#sea)" opacity="0.8"/>
+    <path d="M0 600 Q300 540 600 600 T1200 600 V800 H0Z" style="fill: var(--hero-sea-top)" opacity="0.6"/>
+  </svg>
+
+  <div class="container hero-content">
+    <h1 id="hero-title" class="hero-title">Sail the Costa Brava</h1>
+    <p class="hero-subtitle lead">Shared catamaran, private charter &amp; sunset sails from Lloret de Mar</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-primary btn-lg">Book your spot</a>
+      <a href="#experiencias" class="btn btn-outline btn-lg">Experiences</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>Scroll to explore</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M19 12l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- 3D Model Section -->
+<section id="barco" class="section section-boat" aria-labelledby="boat-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="boat-title" class="section-title">The boat, in three dimensions</h2>
+      <p class="section-lede">A scale model of the catamaran as she sails: two hulls, central cockpit and bow trampoline. Turn it to read how weight is distributed and how much deck you really get before you step aboard.</p>
+    </header>
+
+    <div class="boat-viewer" data-catamaran3d>
+      <div class="boat-viewer-stage">
+        <canvas class="boat-viewer-canvas" width="1280" height="720" tabindex="0"
+                role="img" aria-label="3D model of the catamaran"></canvas>
+        <div class="boat-viewer-fallback">
+          <svg viewBox="0 0 1200 520" aria-hidden="true" focusable="false">
+            <path d="M150 300 L150 214 226 186 318 244 412 224 520 300Z" fill="currentColor" opacity=".82"/>
+            <path d="M1050 306 L1050 200 L968 232 L902 272 L826 282 L730 306Z" fill="currentColor" opacity=".82"/>
+            <path d="M520 300 H680 L700 340 H500Z" fill="currentColor" opacity=".55"/>
+            <path d="M600 148 V300" stroke="currentColor" stroke-width="6"/>
+            <path d="M0 306 Q300 254 600 306 T1200 306 V520 H0Z" fill="currentColor" opacity=".16"/>
+          </svg>
+          <p>This browser cannot show the 3D view. The boat is still covered by the photos and the booking details.</p>
+        </div>
+      </div>
+
+      <div class="boat-viewer-bar">
+        <p class="boat-viewer-hint" data-viewer-hint>Drag to rotate. With the viewer focused, use the arrow keys to orbit and + or − to zoom.</p>
+        <div class="boat-viewer-controls" role="group" aria-label="3D view controls">
+          <button type="button" class="boat-viewer-btn" data-viewer-action="reset" aria-label="Reset view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <dl class="boat-specs">
+        <div><dt>Length</dt><dd>12,0 m</dd></div>
+        <div><dt>Beam</dt><dd>7,0 m</dd></div>
+        <div><dt>Draft</dt><dd>0,95 m</dd></div>
+        <div><dt>Mast</dt><dd>15,6 m</dd></div>
+      </dl>
+      <p class="boat-specs-note">Dimensions of the model you are looking at. The figures for the actual unit are confirmed on booking.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Experiences Section -->
+<section id="experiencias" class="section" aria-labelledby="experiences-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Sailing Experiences</span>
+      <h2 id="experiences-title" class="section-title">Choose your Mediterranean adventure</h2>
+    </header>
+
+    <div class="grid grid-3">
+      
+      <article class="card experience-card reveal">
+        <div class="card-body">
+          <span class="badge badge-primary">4 h</span>
+          <h3 class="card-title">Shared Catamaran Tour</h3>
+          <p class="card-text">3-hour trip through Lloret&#39;s turquoise coves. Includes swim in crystal-clear cove, snorkel &amp; welcome drink.</p>
+
+          <div class="card-meta">
+            <span class="card-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2v20M17 5H7"/>
+              </svg>
+              4 h
+            </span>
+            <span class="card-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              Up to 146 seats
+            </span>
+          </div>
+
+          <div class="experience-highlights">
+            
+            <span class="experience-highlight">Bow nets</span>
+            
+            <span class="experience-highlight">Music on board</span>
+            
+            <span class="experience-highlight">Professional crew</span>
+            
+          </div>
+        </div>
+        <div class="card-body" style="border-top: 1px solid var(--color-line); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);">
+          <span class="badge badge-accent" style="font-size: var(--font-size-fluid-lg);">50 €</span>
+          <a href="#contacto" class="btn btn-primary" data-experience="shared" data-book-item="shared">Book</a>
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+
+<!-- Datos verificados de la salida -->
+<section id="datos" class="section" aria-labelledby="facts-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="facts-title" class="section-title">The trip, in numbers</h2>
+    </header>
+    <dl class="grid grid-4">
+      <div class="card"><div class="card-body"><dt class="small">Departures</dt><dd class="card-title">11:00–15:00 · 15:00–19:00</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Price</dt><dd class="card-title">50 € per person</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Included</dt><dd class="card-title">Barbecue, 5 drinks and DJ</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Capacity</dt><dd class="card-title">146 seats · minimum 5</dd></div></div>
+    </dl>
+  </div>
+</section>
+
+<section id="embarque" class="section" style="background: var(--color-panel);" aria-labelledby="boarding-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Boarding Points</span>
+      <h2 id="boarding-title" class="section-title">We depart from Lloret&#39;s best beaches</h2>
+    </header>
+
+    <div class="grid grid-3">
+      
+      <article class="card port-card reveal">
+        <h3 class="port-name">Playa Grande — Lloret de Mar</h3>
+        
+        
+        <p class="port-schedule">11:00–15:00 · 15:00–19:00</p>
+        
+      </article>
+      
+      <article class="card port-card reveal">
+        <h3 class="port-name">Platja de Fenals</h3>
+        
+        
+        <p class="port-schedule">11:00–15:00 · 15:00–19:00</p>
+        
+      </article>
+      
+      <article class="card port-card reveal">
+        <h3 class="port-name">Playa de S&#39;Abanell — Blanes</h3>
+        
+        
+        <p class="port-schedule">11:00–15:00 · 15:00–19:00</p>
+        
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Frequently Asked Questions</span>
+      <h2 id="faq-title" class="section-title">Your questions answered</h2>
+    </header>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      
+      <details class="faq-item reveal" style="margin-bottom: var(--space-4);">
+        <summary class="faq-question" aria-expanded="false">Do I need to know how to swim?</summary>
+        <div class="faq-answer">
+          <p>Not mandatory. We provide certified life jackets for all ages and crew ensures safety at all times.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal" style="margin-bottom: var(--space-4);">
+        <summary class="faq-question" aria-expanded="false">What if it rains or bad weather?</summary>
+        <div class="faq-answer">
+          <p>Harbor master evaluates conditions 2h before. If unsafe, we offer full refund or free date change.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal" style="margin-bottom: var(--space-4);">
+        <summary class="faq-question" aria-expanded="false">Can I bring my own food/drink?</summary>
+        <div class="faq-answer">
+          <p>Not allowed on shared tours per harbor regulations. Private charters: bring whatever you want (check glass restrictions).</p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contacto" class="section" style="background: var(--color-panel);" aria-labelledby="contact-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Contact &amp; Bookings</span>
+      <h2 id="contact-title" class="section-title">Ready to set sail? Write or call us</h2>
+    </header>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      <form id="enquiry" class="contact-form reveal" novalidate>
+        <input type="hidden" name="experience" id="experience" value="">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="experience-select" class="form-label">Experience of interest</label>
+            <select id="experience-select" name="experience" class="form-select" required>
+              <option value="">Select an experience</option>
+              
+              <option value="shared">Shared Catamaran Tour (50 €)</option>
+              
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date" class="form-label">Preferred date <span aria-hidden="true">*</span></label>
+            <input type="date" id="date" name="date" class="form-input" required autocomplete="bday">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guests" class="form-label">No. of people <span aria-hidden="true">*</span></label>
+            <input type="text" id="guests" name="guests" class="form-input" placeholder="E.g. 2 adults, 1 child" required autocomplete="off">
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">Phone / WhatsApp <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+34 600 000 000" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="form-label">Message (optional)</label>
+          <textarea id="message" name="message" class="form-textarea" rows="4" placeholder="Details, allergies, special occasion..."></textarea>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary" id="whatsapp">Send via WhatsApp</button>
+          <button type="button" class="btn btn-outline" id="email">Send via Email</button>
+          <button type="button" class="btn btn-ghost" id="copy" data-success="Copied! Paste in your chat or email">Copy to clipboard</button>
+        </div>
+
+        <p id="status" class="form-status" aria-live="polite">Ready to send</p>
+        <textarea id="manual" class="form-input" hidden aria-label="Manual copy"></textarea>
+      </form>
+
+      <div class="contact-form reveal" style="margin-top: var(--space-10); padding: var(--space-6); background: var(--color-paper); border-radius: var(--radius-xl); text-align: center;">
+        <h3 class="card-title" style="margin-bottom: var(--space-4);">Direct contact</h3>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4);">
+          <a href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-1.626-5.281 9.876 9.876 0 0 1 4.65-5.955 9.874 9.874 0 0 1 5.276-1.342 9.868 9.868 0 0 1 3.527.87c1.713.6 3.213 1.873 4.38 3.736a9.87 9.87 0 0 1 .944 5.347 9.87 9.87 0 0 1-2.167 4.803 9.867 9.867 0 0 1-5.083 1.697 9.867 9.867 0 0 1-3.466-.947c-.661-.247-1.26-.447-1.787-.588-.461-.125-.912-.226-1.33-.272-.657-.067-1.083-.104-1.437-.104-.38 0-.789.04-1.172.117"/>
+            </svg>
+            <span>Call / WhatsApp</span>
+          </a>
+          <a href="mailto:info@bluesailcostabrava.com" class="btn btn-outline">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>Email</span>
+          </a>
+        </div>
+        <p class="small" style="margin-top: var(--space-3); color: var(--color-muted);">Support: 9:00–20:00 (high season)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Crew Section -->
+<section id="tripulacion" class="section" aria-labelledby="crew-title">
+  <div class="container" data-crew="main"></div>
+</section>
+
+
+<!-- Asistente de IA -->
+<section class="assistant" data-assistant>
+  <button type="button" class="assistant-launch" data-assistant-open aria-expanded="false" aria-controls="assistant-panel">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/>
+    </svg>
+    <span>Ask the assistant</span>
+  </button>
+
+  <div class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="true" aria-labelledby="assistant-title" hidden
+       data-endpoint="/api/ai.php"
+       data-tts-endpoint="/api/tts.php"
+       data-lang="en"
+       data-whatsapp="https://wa.me/34657 852 904">
+    <header class="assistant-head">
+      <span class="assistant-avatar" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 17h16c-2 3.4-4.7 5-8 5s-6-1.6-8-5Z"/>
+          <path d="M12 17V6"/>
+          <path d="M12 7.5 19 12h-7Z"/>
+        </svg>
+      </span>
+      <div class="assistant-identity">
+        <h2 id="assistant-title">Catamaran Assistant</h2>
+        <p class="assistant-presence"><span class="assistant-dot" aria-hidden="true"></span><span data-assistant-status>Online · we reply instantly</span></p>
+      </div>
+      <button type="button" class="assistant-icon" data-assistant-voice aria-pressed="false" aria-label="Read aloud" title="Read aloud">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+          <path d="M17 8.5a5 5 0 0 1 0 7"/>
+          <path d="M20 6a9 9 0 0 1 0 12"/>
+        </svg>
+      </button>
+      <button type="button" class="assistant-icon" data-assistant-close aria-label="Close assistant" title="Close assistant">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions" data-assistant-log></div>
+
+    <ul class="assistant-suggestions" data-assistant-suggestions aria-label="Quick replies"></ul>
+
+    <form class="assistant-form" data-assistant-form>
+      <label class="visually-hidden" for="assistant-input">Type your question…</label>
+      <input id="assistant-input" data-assistant-input type="text" maxlength="600" autocomplete="off" placeholder="Type your question…" required>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+
+    <p class="assistant-note">Answers with the operator&#39;s published data. To close a booking, talk to the team.</p>
+    <script type="application/json" data-assistant-labels>{
+  "title": "Catamaran Assistant",
+  "open": "Ask the assistant",
+  "close": "Close assistant",
+  "placeholder": "Type your question…",
+  "send": "Send",
+  "thinking": "Consulting…",
+  "agentName": "Nuria",
+  "agentRole": "Bluesail Team",
+  "statusOnline": "Online · we reply instantly",
+  "statusOffline": "Outside office hours · we prepare your query",
+  "typing": "writing…",
+  "read": "Read",
+  "sent": "Sent",
+  "quickReplies": "Quick replies",
+  "talkHuman": "Talk to a person",
+  "offlineNotice": "We are currently outside office hours. I give you the published data and prepare your query for the team.",
+  "noAnswer": "I don't have that confirmed. The team will close it.",
+  "voiceOn": "Read aloud",
+  "voiceOff": "Mute voice",
+  "voiceUnavailable": "This browser doesn't have a good voice in your language, so I'll stick to writing.",
+  "voiceNoMicrosoft": "System voices are low quality on this device; use has been discarded.",
+  "retry": "Retry",
+  "deviceOffline": "Offline. Check your network and I'll try again.",
+  "summaryIntro": "Hi, I come from the web assistant.",
+  "disclaimer": "Answers with the operator's published data. To close a booking, talk to the team.",
+  "onRequest": "to query",
+  "fallback": "I don't have that confirmed. Write us on WhatsApp and they will confirm it.",
+  "suggestions": [
+    "How much does the catamaran trip cost?",
+    "What does the ticket include?",
+    "Where do we board?",
+    "How many seats are there?"
+  ],
+  "answers": {
+    "greeting": "Hi. I'm the Catamaran Costa Brava assistant. I can help you with the ticket, boardings, schedule and what the trip includes.",
+    "prices": "The shared trip ticket costs 50 € per person, with four hours sailing, BBQ, five drinks and DJ. Departures at 11:00–15:00 and 15:00–19:00. {season}.",
+    "group": "For {people} people we need to check capacity and exclusivity: the catamaran admits up to 146 with a minimum of 5. The team confirms the best option by WhatsApp: {whatsapp}.",
+    "season": "{season}. For a specific date, the team confirms availability by WhatsApp: {whatsapp}.",
+    "boarding": "Regular boardings: {boarding}. Tossa, Sant Feliu and Platja d'Aro only on exclusive departures. Any doubt, {whatsapp}.",
+    "duration": "Each trip lasts four hours: 11:00 to 15:00 and 15:00 to 19:00.",
+    "includes": "Includes BBQ on board, five drinks per person and unlimited water, DJ and music during the sailing. There is a vegan or vegetarian alternative if notified two days in advance.",
+    "private": "The shared trip is with other groups of the same age; there are also exclusive group and festive trips. What suits you?",
+    "capacity": "Capacity of 146 seats and minimum of 5 per trip.",
+    "music": "The music is played by the DJ on board during the there and back sail.",
+    "booking": "Online booking via the reservation engine or WhatsApp {whatsapp}. The Lloret office is open 10:30 to 13:00 and 16:30 to 20:00, Monday to Saturday.",
+    "cancel": "Cancellation and bad weather conditions are confirmed by the team before booking: {whatsapp} or {phone}.",
+    "accessible": "For accessibility it is advisable to confirm with the team before booking: {whatsapp} or {phone}.",
+    "human": "A person assists you on {whatsapp}, at {phone} or at {email}."
+  }
+}</script>
+  </div>
+</section>
+
+
+<!-- Newsletter Section -->
+<section id="newsletter" class="section" style="background: var(--color-panel);" aria-labelledby="newsletter-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Stay updated</span>
+      <h2 id="newsletter-title" class="section-title">Get exclusive offers and news</h2>
+    </header>
+    <form class="newsletter-form reveal" data-newsletter="footer" novalidate>
+      <div class="newsletter-form__content">
+        <label for="newsletter-email" class="sr-only">Your email</label>
+        <input type="email" id="newsletter-email" name="email" class="form-input newsletter-form__input" placeholder="Your email" required autocomplete="email">
+        <button type="submit" class="btn btn-primary newsletter-form__submit">Subscribe</button>
+      </div>
+      <p class="newsletter-form__note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+  <div class="container footer-content">
+    <div>
+      <p class="footer-brand">Catamaran Costa Brava</p>
+      <p class="footer-made">Made with ⛵ on the Costa Brava</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Experiences, Boarding, Contact">
+      <a href="/en/#experiencias">Experiences</a>
+      <a href="/en/#embarque">Boarding</a>
+      <a href="/en/#contacto">Contact</a>
+    </nav>
+
+    <p class="footer-copyright">© 2025 Catamaran Costa Brava. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- JavaScript -->
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

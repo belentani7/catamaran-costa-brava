@@ -1,13 +1,13 @@
 ﻿/* ==========================================================================
-   Catamaran3D â€” visor 3D procedural del catamarÃ¡n (WebGL2, sin dependencias)
+   Catamaran3D "” visor 3D procedural del catamarán (WebGL2, sin dependencias)
    --------------------------------------------------------------------------
-   Por quÃ© WebGL a mano y no three.js: el presupuesto de JS propio del proyecto
+   Por qué WebGL a mano y no three.js: el presupuesto de JS propio del proyecto
    es < 300 KB en primera carga y el objetivo es GPU integrada Intel UHD 620.
-   three.js aÃ±adirÃ­a ~150 KB gz para una sola escena estÃ¡tica.
+   three.js añadiría ~150 KB gz para una sola escena estática.
 
-   Reglas de rendimiento (AGENTS.md Â§7):
+   Reglas de rendimiento (AGENTS.md §7):
    - devicePixelRatio limitado a 2
-   - un Ãºnico requestAnimationFrame
+   - un único requestAnimationFrame
    - pausa con visibilitychange y fuera de viewport
    - prefers-reduced-motion: fotograma fijo, sin bucle
    ========================================================================== */
@@ -17,7 +17,7 @@ const SKY_HORIZON = [0.72, 0.83, 0.87];
 const FOG = [0.70, 0.81, 0.85];
 const SUN_DIR = [0.42, 0.62, 0.36];
 
-/* ---------- Ãlgebra mÃ­nima (column-major, como WebGL ---------- */
+/* ---------- Ãlgebra mínima (column-major, como WebGL ---------- */
 
 function perspective(fovyRad, aspect, near, far) {
   const f = 1 / Math.tan(fovyRad / 2);
@@ -73,7 +73,7 @@ function multiply4(a, b) {
   return o;
 }
 
-/* ---------- CompilaciÃ³n de programas ---------- */
+/* ---------- Compilación de programas ---------- */
 
 function compile(gl, type, source) {
   const sh = gl.createShader(type);
@@ -123,7 +123,7 @@ out vec4 outColor;
 void main() {
   float t = pow(clamp(vUv.y, 0.0, 1.0), 0.85);
   vec3 col = mix(uHorizon, uTop, t);
-  // Bruma cÃ¡lida pegada al horizonte: da profundidad sin coste de niebla volumÃ©trica
+  // Bruma cálida pegada al horizonte: da profundidad sin coste de niebla volumétrica
   col += vec3(0.10, 0.075, 0.045) * pow(1.0 - t, 6.0);
   outColor = vec4(col, 1.0);
 }`;
@@ -159,7 +159,7 @@ void main() {
   vec3 l = normalize(uSun);
   vec3 v = normalize(uEye - vWorld);
 
-  // IluminaciÃ³n envolvente: las velas son tela translÃºcida y no deben
+  // Iluminación envolvente: las velas son tela translúcida y no deben
   // hundirse en negro cuando su normal apunta a sotavento
   float diff = max(dot(n, l), 0.0);
   float wrap = max(dot(n, l) * 0.5 + 0.5, 0.0);
@@ -192,7 +192,7 @@ out float vHeight;
 out float vSlope;
 
 // Ola de Gerstner acumulada. Sin arrays const: el driver integrado evita
-// indexaciÃ³n dinÃ¡mica de arrays uniformes/const.
+// indexación dinámica de arrays uniformes/const.
 void gerstner(vec2 xz, vec2 dir, float len, float amp, float steep, float t,
               inout vec3 p, inout vec3 tangent, inout vec3 binormal) {
   vec2 d = normalize(dir);
@@ -215,14 +215,14 @@ void main() {
   vec3 tangent = vec3(1.0, 0.0, 0.0);
   vec3 binormal = vec3(0.0, 0.0, 1.0);
 
-  // Mar de costa con viento de traviesa: tres trenes, no ocÃ©ano abierto
+  // Mar de costa con viento de traviesa: tres trenes, no océano abierto
   gerstner(aXZ, vec2(1.0, 0.35), 17.0, 0.30, 0.60, uTime, p, tangent, binormal);
   gerstner(aXZ, vec2(-0.62, 1.0), 9.5, 0.16, 0.55, uTime, p, tangent, binormal);
   gerstner(aXZ, vec2(0.24, -1.0), 5.25, 0.075, 0.50, uTime, p, tangent, binormal);
 
   vec3 normal = normalize(cross(binormal, tangent));
 
-  // AtenuaciÃ³n cerca del casco: el agua no debe atravesar las obras vivas
+  // Atenuación cerca del casco: el agua no debe atravesar las obras vivas
   float fade = smoothstep(3.0, 11.0, length(aXZ));
   p.y *= mix(0.28, 1.0, fade);
 
@@ -251,7 +251,7 @@ out vec4 outColor;
 // Semiejes del casco en XZ: definen la sombra proyectada y el collar de espuma
 const vec2 HULL_HALF = vec2(3.5, 6.0);
 
-// Distancia a un rectÃ¡ngulo redondeado: es la forma real de la huella en el
+// Distancia a un rectángulo redondeado: es la forma real de la huella en el
 // agua, no una elipse, y evita que el collar se vaya fuera del casco
 float rectDist(vec2 p, vec2 half_) {
   vec2 q = abs(p) - half_;

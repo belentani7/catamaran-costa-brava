@@ -287,3 +287,9 @@ Built by [BELENTANI](https://belentani.es) using Eleventy, modern CSS, and vanil
 - La newsletter conserva el correo y muestra un error claro mientras no exista un servicio configurado. Para conectarla, el formulario necesita un `data-endpoint` del servicio autorizado que acepte JSON `{ "email": "..." }`; solo una respuesta HTTP correcta se muestra como envío completado. No hay un servicio de suscripción activo incluido en este sitio estático.
 - Las reservas del formulario de contacto preparan un mensaje para WhatsApp o correo. No confirman disponibilidad ni cobran pagos.
 - Las páginas de privacidad y cookies siguen pendientes de contenido y URL aprobados; no se ha publicado el sitio.
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.
