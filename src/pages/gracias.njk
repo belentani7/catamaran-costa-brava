@@ -39,7 +39,7 @@ permalink: "/{{ lang }}/gracias/index.html"
       </p>
 
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center;">
-        <a href="/" class="btn btn-primary">
+        <a href="/{{ lang }}/" class="btn btn-primary">
           ← {{ 'Volver al inicio' if lang == 'es' else 'Back to home' }}
         </a>
         <a href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
@@ -52,21 +52,21 @@ permalink: "/{{ lang }}/gracias/index.html"
 
       <p class="small" style="margin-top: var(--space-6); color: var(--color-muted);">
         {% if lang == 'es' %}
-        ¿Tienes más preguntas? Consulta nuestras <a href="#faq" style="color: var(--color-brand-accent);">Preguntas Frecuentes</a>.
+        ¿Tienes más preguntas? Consulta nuestras <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">Preguntas Frecuentes</a>.
         {% elif lang == 'ca' %}
-        Tens més dubtes? Consulta les nostres <a href="#faq" style="color: var(--color-brand-accent);">Preguntes Freqüents</a>.
+        Tens més dubtes? Consulta les nostres <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">Preguntes Freqüents</a>.
         {% elif lang == 'fr' %}
-        D'autres questions ? Consultez notre <a href="#faq" style="color: var(--color-brand-accent);">FAQ</a>.
+        D'autres questions ? Consultez notre <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">FAQ</a>.
         {% elif lang == 'de' %}
-        Noch Fragen? Sehen Sie unsere <a href="#faq" style="color: var(--color-brand-accent);">FAQ</a>.
+        Noch Fragen? Sehen Sie unsere <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">FAQ</a>.
         {% elif lang == 'it' %}
-        Altre domande? Consulta le nostre <a href="#faq" style="color: var(--color-brand-accent);">FAQ</a>.
+        Altre domande? Consulta le nostre <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">FAQ</a>.
         {% elif lang == 'pt' %}
-        Mais dúvidas? Consulte nossas <a href="#faq" style="color: var(--color-brand-accent);">Perguntas Frequentes</a>.
+        Mais dúvidas? Consulte nossas <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">Perguntas Frequentes</a>.
         {% elif lang == 'nl' %}
-        Meer vragen? Raadpleeg onze <a href="#faq" style="color: var(--color-brand-accent);">Veelgestelde Vragen</a>.
+        Meer vragen? Raadpleeg onze <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">Veelgestelde Vragen</a>.
         {% else %}
-        More questions? Check our <a href="#faq" style="color: var(--color-brand-accent);">FAQ</a>.
+        More questions? Check our <a href="/{{ lang }}/#faq" style="color: var(--color-brand-accent);">FAQ</a>.
         {% endif %}
       </p>
     </div>

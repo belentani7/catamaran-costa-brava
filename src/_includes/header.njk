@@ -1,6 +1,7 @@
+{% set home = "/" + currentLang + "/" %}
 <header class="header" role="banner">
   <div class="container nav">
-    <a href="#main" class="brand" aria-label="{{ t.site.name }} - Inicio">
+    <a href="{{ home }}" class="brand" aria-label="{{ t.site.name }} - Inicio">
       <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
         <path d="M19 3L4 29H19ZM23 10L36 29H23Z" fill="currentColor"/>
         <path d="M3 32Q20 39 37 32" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -12,10 +13,10 @@
     </a>
 
     <nav id="navlinks" class="nav-links" aria-label="{{ t.nav.experiences }}">
-      <a href="#experiencias">{{ t.nav.experiences }}</a>
-      <a href="#embarque">{{ t.nav.boarding }}</a>
-      <a href="#faq">{{ t.nav.faq }}</a>
-      <a href="#contacto">{{ t.nav.contact }}</a>
+      <a href="{{ home }}#experiencias">{{ t.nav.experiences }}</a>
+      <a href="{{ home }}#embarque">{{ t.nav.boarding }}</a>
+      <a href="{{ home }}#faq">{{ t.nav.faq }}</a>
+      <a href="{{ home }}#contacto">{{ t.nav.contact }}</a>
     </nav>
 
     <select
@@ -38,6 +39,6 @@
       type="button"
     >☰</button>
 
-    <a href="#contacto" class="btn btn-primary">{{ t.nav.cta }}</a>
+    <a href="{{ home }}#contacto" class="btn btn-primary">{{ t.nav.cta }}</a>
   </div>
 </header>
