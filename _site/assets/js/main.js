@@ -94,25 +94,41 @@ const ComponentImports = {
 
     if (!toggle || !nav) return;
 
-    toggle.addEventListener('click', () => {
-      const isOpen = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.textContent = isOpen ? '✕' : '☰';
-    });
-
-    $$('#navlinks a').forEach(link => {
-      link.addEventListener('click', () => {
-        nav.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = '☰';
+    const header = toggle.closest('.header');
+    if (header && 'ResizeObserver' in window) {
+      const resize = new ResizeObserver(() => {
+        document.documentElement.style.setProperty(
+          '--header-offset', Math.ceil(header.getBoundingClientRect().height) + 'px'
+        );
       });
+      resize.observe(header);
+    }
+
+    function setOpen(open) {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '\u2715' : '\u2630';
+    }
+
+    toggle.addEventListener('click', () => {
+      const open = !nav.classList.contains('open');
+      setOpen(open);
+      if (open) nav.querySelector('a')?.focus({ preventScroll: true });
     });
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = '☰';
+    document.addEventListener('click', (event) => {
+      if (!nav.classList.contains('open') || toggle.contains(event.target)) return;
+      if (!nav.contains(event.target) || event.target.closest('a')) setOpen(false);
+    });
+
+    document.addEventListener('focusin', (event) => {
+      if (nav.classList.contains('open') && !nav.contains(event.target) &&
+          !toggle.contains(event.target)) setOpen(false);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && nav.classList.contains('open')) {
+        setOpen(false);
         toggle.focus();
       }
     });
@@ -280,7 +296,7 @@ const ComponentImports = {
       if (!target) return;
 
       e.preventDefault();
-      const headerOffset = 95;
+      const headerOffset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 95;
       const elementPosition = target.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 

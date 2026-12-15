@@ -19,7 +19,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 95px;
+  scroll-padding-top: calc(var(--header-offset, 87px) + 8px);
   text-size-adjust: 100%;
 }
 
@@ -682,10 +682,17 @@ small {
   }
 
   .nav-links.open {
+    max-height: calc(100vh - var(--header-offset, 95px));
+    max-height: calc(100dvh - var(--header-offset, 95px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    gap: var(--space-1);
     display: flex;
   }
 
   .nav-links a {
+    flex: none;
+    min-height: 44px;
     width: 100%;
     text-align: center;
     padding: var(--space-3);
