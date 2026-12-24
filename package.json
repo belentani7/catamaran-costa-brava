@@ -32,7 +32,7 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "@11ty/eleventy": "^2.0.1",
-    "@11ty/eleventy-img": "^4.0.0",
+    "@11ty/eleventy-img": "^7.1.1",
     "stylelint": "^16.0.0",
     "stylelint-config-standard": "^36.0.0",
     "eslint": "^8.56.0",
