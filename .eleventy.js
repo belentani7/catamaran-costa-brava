@@ -151,6 +151,8 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addGlobalData('locales', locales);
   eleventyConfig.addGlobalData('languages', Object.keys(locales));
+  // Las páginas con traducción parcial siguen disponibles fuera del índice.
+  eleventyConfig.addGlobalData('searchLanguages', ['es', 'en', 'pl', 'ru', 'sv']);
   eleventyConfig.addGlobalData('buildTime', new Date().toISOString());
 
   // ---------- Build: Generate all language versions ----------

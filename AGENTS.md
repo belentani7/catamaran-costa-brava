@@ -106,7 +106,7 @@ uv run server.py --transport streamable-http  # HTTP transport
 
 ## Licencia
 
-MIT (código del ecosistema © Pedro Marcos Santos Belentani).
+Véase LICENSE. Derechos reservados sobre el contenido propio. Se mantienen los derechos de terceros y las licencias concedidas anteriormente.
 
 ## Idioma de documentación
 
